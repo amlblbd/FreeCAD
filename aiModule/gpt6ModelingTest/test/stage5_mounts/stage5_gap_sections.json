@@ -1,0 +1,148 @@
+{
+  "completed": true,
+  "file": "B_pillar_stage5_top_details.FCStd",
+  "sha256": "8c58a2ead51226b0dda1ff81ff3ce229eacc9b20b441fdc9704d527c8837280a",
+  "sections": [
+    {
+      "z": 145.938786,
+      "probes": [
+        {
+          "point": [
+            0.0,
+            19.693833605875724,
+            145.938786
+          ],
+          "reference_interval_length": 7.022818952270477,
+          "in_model": true,
+          "distance_to_model": 0
+        },
+        {
+          "point": [
+            70.0,
+            18.90171569484201,
+            145.938786
+          ],
+          "reference_interval_length": 7.026704359167304,
+          "in_model": true,
+          "distance_to_model": 0
+        },
+        {
+          "point": [
+            130.0,
+            9.434230266050506,
+            145.938786
+          ],
+          "reference_interval_length": 8.878312026735301,
+          "in_model": true,
+          "distance_to_model": 0
+        }
+      ]
+    },
+    {
+      "z": 180.0,
+      "probes": [
+        {
+          "point": [
+            0.0,
+            20.696136969693512,
+            180.0
+          ],
+          "reference_interval_length": 2.5022571484883187,
+          "in_model": true,
+          "distance_to_model": 0
+        },
+        {
+          "point": [
+            70.0,
+            20.246451675522295,
+            180.0
+          ],
+          "reference_interval_length": 2.5024894928590626,
+          "in_model": true,
+          "distance_to_model": 0
+        },
+        {
+          "point": [
+            130.0,
+            11.436033165239792,
+            180.0
+          ],
+          "reference_interval_length": 3.1327376172097487,
+          "in_model": true,
+          "distance_to_model": 0
+        }
+      ]
+    },
+    {
+      "z": 230.0,
+      "probes": [
+        {
+          "point": [
+            0.0,
+            18.10973203478374,
+            230.0
+          ],
+          "reference_interval_length": 2.60362351379365,
+          "in_model": true,
+          "distance_to_model": 0
+        },
+        {
+          "point": [
+            70.0,
+            19.765815614460806,
+            230.0
+          ],
+          "reference_interval_length": 2.502727309169842,
+          "in_model": true,
+          "distance_to_model": 0
+        },
+        {
+          "point": [
+            130.0,
+            12.389866889958626,
+            230.0
+          ],
+          "reference_interval_length": 2.8231132342717373,
+          "in_model": true,
+          "distance_to_model": 0
+        }
+      ]
+    },
+    {
+      "z": 276.178517,
+      "probes": [
+        {
+          "point": [
+            0.0,
+            10.413481703748346,
+            276.178517
+          ],
+          "reference_interval_length": 7.73445452696253,
+          "in_model": true,
+          "distance_to_model": 0
+        },
+        {
+          "point": [
+            70.0,
+            17.568756864486446,
+            276.178517
+          ],
+          "reference_interval_length": 7.171549110830043,
+          "in_model": true,
+          "distance_to_model": 0
+        },
+        {
+          "point": [
+            130.0,
+            10.914615212906455,
+            276.178517
+          ],
+          "reference_interval_length": 7.353662930044187,
+          "in_model": true,
+          "distance_to_model": 0
+        }
+      ]
+    }
+  ],
+  "scope": "Sparse Y-ray interval midpoints in previously unsampled height bands; not exhaustive deviation measurement"
+}

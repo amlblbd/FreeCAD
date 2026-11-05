@@ -1,0 +1,20 @@
+{
+  "status": "engineering_baseline_available_strict_fit_deferred",
+  "left_local_checkpoint": "left_transition_checkpoint.json",
+  "left_local_passed": true,
+  "right_connection_passed": false,
+  "whole_body_accepted": false,
+  "topology_checks_passed": true,
+  "reference_root_fit_passed": false,
+  "model_sha256": "f5a345a11bbc8baf626c9d0f7febfe363d78a49d75659438f728f10a69e2cbe7",
+  "root_witness_count": 8,
+  "root_witness_failures": 7,
+  "local_root_checkpoint": "root_local_checkpoint.json",
+  "local_root_checkpoint_note": "Independent left/right assemblies pass topology, 8 root witnesses, holes and save/reopen. Full-body connections still fail; original delivery unchanged.",
+  "right_local_checkpoint": "right_connection_checkpoint.json",
+  "right_local_topology_passed": true,
+  "right_seam_material_passed": false,
+  "engineering_working_baseline_accepted": true,
+  "engineering_checkpoint": "engineering_checkpoint.json",
+  "new_ear_integration_passed": false
+}

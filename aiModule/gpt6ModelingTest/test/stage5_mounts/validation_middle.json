@@ -1,0 +1,388 @@
+{
+  "passed": true,
+  "input_sha256": "739b6d1e0f8fc44ffbf7123fb282982e1dac99f12f148dd15575398c97e9232d",
+  "module_sha256": "35e7e22f04b3d271a89d0528eab0e2589d4af8b94adf67447b064c9cddc0b4c7",
+  "datum": [
+    15.312560000002222,
+    -12.716769,
+    301.23878599999995
+  ],
+  "plane": {
+    "depth": 26.365243868881013,
+    "slope_x": 0.3649265280250294,
+    "slope_z": -0.08253276075912215,
+    "overlap": 0.9648986551044534,
+    "max_fit_residual": 0.9148986551044533
+  },
+  "shell_samples": [
+    {
+      "dx": -13.0,
+      "dz": -7.199999999999999,
+      "inner": 9.396252256453977,
+      "outer": 12.204304629829494,
+      "rear": 10.463564537125766,
+      "overlap": 1.0673122806717892,
+      "outer_clearance": 1.740740092703728
+    },
+    {
+      "dx": -13.0,
+      "dz": 0.8000000000000007,
+      "inner": 8.451987686463383,
+      "outer": 11.240513219478999,
+      "rear": 9.803302451052788,
+      "overlap": 1.3513147645894055,
+      "outer_clearance": 1.43721076842621
+    },
+    {
+      "dx": -13.0,
+      "dz": 10.8,
+      "inner": 7.314037296272751,
+      "outer": 10.092814365235384,
+      "rear": 8.977974843461567,
+      "overlap": 1.6639375471888158,
+      "outer_clearance": 1.114839521773817
+    },
+    {
+      "dx": 0.0,
+      "dz": -7.199999999999999,
+      "inner": 15.157609401451147,
+      "outer": 17.789410144870217,
+      "rear": 15.207609401451148,
+      "overlap": 0.05000000000000071,
+      "outer_clearance": 2.5818007434190697
+    },
+    {
+      "dx": 0.0,
+      "dz": 0.8000000000000007,
+      "inner": 14.403214199678196,
+      "outer": 17.061866952105397,
+      "rear": 14.54734731537817,
+      "overlap": 0.1441331156999741,
+      "outer_clearance": 2.5145196367272273
+    },
+    {
+      "dx": 0.0,
+      "dz": 10.8,
+      "inner": 13.397194112446847,
+      "outer": 16.10512247468609,
+      "rear": 13.722019707786949,
+      "overlap": 0.32482559534010136,
+      "outer_clearance": 2.3831027668991425
+    },
+    {
+      "dx": 13.0,
+      "dz": -7.199999999999999,
+      "inner": 18.152443997693197,
+      "outer": 20.65714795309045,
+      "rear": 19.951654265776526,
+      "overlap": 1.7992102680833284,
+      "outer_clearance": 0.7054936873139255
+    },
+    {
+      "dx": 13.0,
+      "dz": 0.8000000000000007,
+      "inner": 17.93143194487473,
+      "outer": 20.449025756039404,
+      "rear": 19.29139217970355,
+      "overlap": 1.3599602348288187,
+      "outer_clearance": 1.1576335763358543
+    },
+    {
+      "dx": 13.0,
+      "dz": 10.8,
+      "inner": 17.54267048257448,
+      "outer": 20.098800090466682,
+      "rear": 18.466064572112327,
+      "overlap": 0.9233940895378474,
+      "outer_clearance": 1.6327355183543553
+    }
+  ],
+  "local": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 27,
+    "bop": "passed"
+  },
+  "material": {
+    "hole": {
+      "expected": false,
+      "actual": false
+    },
+    "mouth": {
+      "expected": false,
+      "actual": false
+    },
+    "left_plate": {
+      "expected": true,
+      "actual": true
+    },
+    "right_plate": {
+      "expected": true,
+      "actual": true
+    }
+  },
+  "wall_trial": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 27,
+    "bop": "passed"
+  },
+  "wall_volume_change": 535.9408466950863,
+  "contact_volume": 177.10586072369904,
+  "assembly": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 904,
+    "bop": "passed"
+  },
+  "reload": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 904,
+    "bop": "passed"
+  },
+  "file": "B_pillar_stage5_two_mounts.FCStd",
+  "sha256": "960bc769d13fd15e1ea1d5f8ee512d0a2088ce567130f5644cb25bda56230800",
+  "boundary": {
+    "passed": true,
+    "samples": [
+      {
+        "point": [
+          0.9555378,
+          8.6266142,
+          318.4958082
+        ],
+        "overlap": 1.763710650706118,
+        "outer_clearance": 1.0105680318587726
+      },
+      {
+        "point": [
+          0.9555378,
+          9.338749,
+          309.8672971
+        ],
+        "overlap": 1.4840920157784012,
+        "outer_clearance": 1.2927185405048291
+      },
+      {
+        "point": [
+          0.9555378,
+          10.0508839,
+          301.238786
+        ],
+        "overlap": 1.1693365609393265,
+        "outer_clearance": 1.6257811999491114
+      },
+      {
+        "point": [
+          2.2512295,
+          10.5237162,
+          301.238786
+        ],
+        "overlap": 1.036330311457311,
+        "outer_clearance": 1.7733676092195925
+      },
+      {
+        "point": [
+          2.4737141,
+          8.8844731,
+          322.0842485
+        ],
+        "overlap": 1.6969801261626127,
+        "outer_clearance": 1.0825640447769391
+      },
+      {
+        "point": [
+          3.5469212,
+          10.9965484,
+          301.238786
+        ],
+        "overlap": 0.9044460016010358,
+        "outer_clearance": 1.9165627012315785
+      },
+      {
+        "point": [
+          3.5513382,
+          10.2901701,
+          309.8170796
+        ],
+        "overlap": 1.205916994178212,
+        "outer_clearance": 1.5962823864863278
+      },
+      {
+        "point": [
+          3.5559666,
+          9.5838683,
+          318.3953794
+        ],
+        "overlap": 1.4744757244068953,
+        "outer_clearance": 1.3110072926091458
+      },
+      {
+        "point": [
+          4.3127165,
+          9.7119493,
+          320.1895408
+        ],
+        "overlap": 1.4429952378903295,
+        "outer_clearance": 1.344998355270036
+      },
+      {
+        "point": [
+          5.9555378,
+          10.038583,
+          323.4958082
+        ],
+        "overlap": 1.3519191614663661,
+        "outer_clearance": 1.4403140147384583
+      },
+      {
+        "point": [
+          6.0499404,
+          10.2871563,
+          320.9014056
+        ],
+        "overlap": 1.2750837720851536,
+        "outer_clearance": 1.5226975706813377
+      },
+      {
+        "point": [
+          15.31256,
+          13.4532087,
+          323.4958082
+        ],
+        "overlap": 0.393913610999002,
+        "outer_clearance": 2.331782395984332
+      },
+      {
+        "point": [
+          15.325434,
+          13.6708927,
+          320.9151845
+        ],
+        "overlap": 0.33790577009218126,
+        "outer_clearance": 2.373439663871597
+      },
+      {
+        "point": [
+          24.6008805,
+          17.0547653,
+          320.9271065
+        ],
+        "overlap": 0.3930982285985607,
+        "outer_clearance": 2.216269231509905
+      },
+      {
+        "point": [
+          24.6695822,
+          16.8678343,
+          323.4958082
+        ],
+        "overlap": 0.3531028456337708,
+        "outer_clearance": 2.262551808597891
+      },
+      {
+        "point": [
+          26.3459193,
+          17.7494708,
+          320.2256325
+        ],
+        "overlap": 0.613355376140948,
+        "outer_clearance": 1.9758771983026016
+      },
+      {
+        "point": [
+          27.1075754,
+          18.1753041,
+          318.4338014
+        ],
+        "overlap": 0.7827961320450392,
+        "outer_clearance": 1.7883903223721127
+      },
+      {
+        "point": [
+          27.1106113,
+          18.8859879,
+          309.8362954
+        ],
+        "overlap": 1.1138360791982471,
+        "outer_clearance": 1.4229420584492125
+      },
+      {
+        "point": [
+          27.1135344,
+          19.5966308,
+          301.238786
+        ],
+        "overlap": 1.5373993638827557,
+        "outer_clearance": 0.9731074994354074
+      },
+      {
+        "point": [
+          28.1536409,
+          18.2559388,
+          322.0820786
+        ],
+        "overlap": 0.8282417255050625,
+        "outer_clearance": 1.7382188720919238
+      },
+      {
+        "point": [
+          28.3915583,
+          20.0630156,
+          301.238786
+        ],
+        "overlap": 1.8817678658225887,
+        "outer_clearance": 0.622816094162097
+      },
+      {
+        "point": [
+          29.6695822,
+          19.1051307,
+          318.4958082
+        ],
+        "overlap": 1.2667883845602255,
+        "outer_clearance": 1.2552302366661472
+      },
+      {
+        "point": [
+          29.6695822,
+          19.8172656,
+          309.8672971
+        ],
+        "overlap": 1.7177441334665957,
+        "outer_clearance": 0.7838893666684115
+      },
+      {
+        "point": [
+          29.6695822,
+          20.5294004,
+          301.238786
+        ],
+        "overlap": 2.2527453804336233,
+        "outer_clearance": 0.25340928039276633
+      }
+    ],
+    "min_overlap": 0.33790577009218126,
+    "min_outer_clearance": 0.25340928039276633
+  },
+  "scope": "Two mounting seats integrated. Other seats, independent ribs and local structures remain pending.",
+  "source_hashes": {
+    "MountFeature.py": "35e7e22f04b3d271a89d0528eab0e2589d4af8b94adf67447b064c9cddc0b4c7",
+    "MountUnion.py": "171b7954b49d11992826dd64deee003522a25654ccba46c04f2e520a08ad6bab",
+    "build_middle_mount.py": "9aa6ece907e65c015d89ff1e23c91bc777fdaea1e494516cc12292d599aefac2",
+    "check_middle_boundary.py": "7349b932f6a14bf73e67adce087d90ec5c808548effe8c9f78724e2abfa17aa5",
+    "preview_middle.py": "c9db4d2b7126f3a083ef89ee1c43126b0ef07b690d38354f2b5b7cb6302cb058",
+    "archive_middle.py": "c85fea5397a4b580e6b9bc96a78e3f1062e65dd9835f7352588b296059c8e91b",
+    "OpenTwoMounts.FCMacro": "4ca12fa0f6bab0d15df4370d5484f02517d48697e5d878ffc19887c311330286"
+  },
+  "input_hashes": {
+    "reference_for_sampling.brep": "9e40f9d7a7d76bdfa60b36d3c8cde70897a0b60098b3a929ef30aa9fe588bb72",
+    "integrated_candidate.brep": "80d99f3295ed984e2262df5207f0bcbd64c6c5ebec98a706d8903c30aaa53ea0"
+  },
+  "preview_sha256": "c0a4141658321b47a46b9e5b12a64ae08720bd9f3145a410b35286c144c0819a"
+}

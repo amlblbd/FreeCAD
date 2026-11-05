@@ -1,0 +1,19 @@
+import json,hashlib,ast
+from pathlib import Path
+H=Path(__file__).resolve().parent;W=H/'work';sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+r=json.loads((W/'assemble_second_rib.json').read_text());local=json.loads((W/'build_second_rib_local.json').read_text());old=json.loads((H/'validation_rib.json').read_text());connection=json.loads((W/'second_rib_connection.json').read_text())
+assert r['passed'] and local['passed'] and old['passed'] and connection['passed']
+assert sha(H/r['file'])==r['sha256'];assert sha(H/local['file'])==r['local_sha256']==local['sha256']
+assert sha(H/old['file'])==r['input_sha256']==old['sha256']
+shared=['MountFeature.py','MountUnion.py','AsymmetricMount.py','ClipPost.py','LowerPad.py','RightLowerReturn.py','UpperMount.py','UpperPost.py','UpperPad.py','UpperReturn.py','TransverseRib.py']
+for n in shared:assert sha(H/n)==old['source_hashes'][n]
+names=shared+['SecondRib.py','prepare_second_rib.py','build_second_rib_local.py','check_second_rib_connection.py','assemble_second_rib.py','preview_second_rib.py','archive_second_rib.py','OpenTwoRibs.FCMacro']
+for n in names:ast.parse((H/n).read_text(encoding='utf-8-sig'),filename=n)
+r['source_hashes']={n:sha(H/n) for n in names};r['local_validation']=local;r['connection_validation']=connection
+r['profile_sha256']=sha(H/'second_rib_profile.json');r['preview_sha256']=sha(H/'second_rib_comparison.png')
+r['reference_sha256']=sha(H.parent/'stage4_transition/work/reference_for_sampling.brep')
+r['shell_sha256']=sha(H.parent/'stage4_transition/work/integrated_candidate.brep')
+r['completed_rib_datums']=[336.638786,358.638786]
+r['scope']='Second independent transverse rib at Z358.638786; first rib preserved, constant 1 mm thickness and 0.35 mm whole-outline allowance. Remaining candidate ribs and other local structures pending.'
+(H/'validation_second_rib.json').write_text(json.dumps(r,indent=2)+'\n')
+print('Second rib checkpoint archived; earlier assembly and shared modules preserved.')

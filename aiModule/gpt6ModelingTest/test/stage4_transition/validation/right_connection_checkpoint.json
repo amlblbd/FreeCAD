@@ -1,0 +1,7563 @@
+{
+  "scope": "Right local topology passes; expanded seam material check fails. Not accepted for whole-body integration.",
+  "whole_body_accepted": false,
+  "seam_trial": [
+    {
+      "y": 8.0,
+      "passed": true,
+      "patch": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 29,
+        "volume": 928.4452101800098,
+        "area": 972.819486082478,
+        "bbox": [
+          196.40315076073261,
+          -4.104671913467264,
+          39.91260425060557,
+          223.99147969148157,
+          18.042267684755757,
+          57.76328710429971
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      },
+      "repair": {
+        "code": 0,
+        "stdout": "edge_tolerance_before=0.000703711 measured_deviation=0.000703739 required=0.000739026\nedge_tolerance_before=0.00153511 measured_deviation=0.00153532 required=0.00161218\nedge_tolerance_before=0.000401728 measured_deviation=0.000423444 required=0.000444716\n",
+        "stderr": ""
+      },
+      "joined": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 178,
+        "volume": 4212.068350791384,
+        "area": 4650.277189982228,
+        "bbox": [
+          142.0213914894557,
+          -31.988632969445668,
+          39.91260425060557,
+          223.99147969148157,
+          26.55538948693165,
+          57.76328710429971
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      }
+    }
+  ],
+  "previous_join_audit": [
+    {
+      "name": "right_corner_join_fixed",
+      "code": 6,
+      "stdout": "status=2 max_distance=0 type=7 face=0 edge=0 bbox=209.759,9.67428,42.4096,210.411,10.3257,43.0611 type=6 face=0 edge=238 bbox=180.27,9.8866,42.6,211.325,22.8291,42.6\nstatus=2 max_distance=0 type=7 face=0 edge=0 bbox=215.126,9.56011,44.4601,216.005,10.4399,45.3399 type=6 face=0 edge=134 bbox=176.178,9.93007,44.8,216.355,25.3305,44.8\n",
+      "stderr": ""
+    },
+    {
+      "name": "right_join_volume",
+      "code": 6,
+      "stdout": "status=2 max_distance=0 type=7 face=0 edge=0 bbox=210.918,9.70676,42.3068,211.505,10.2932,42.8932 type=6 face=0 edge=95 bbox=210.085,9.99998,42.3918,212.833,10,42.7352\nstatus=2 max_distance=0 type=6 face=0 edge=77 bbox=215.566,10,44.7866,216.366,10,44.9009 type=6 face=0 edge=134 bbox=215.343,9.77772,44.5777,216.507,10.2223,45.1223\nstatus=2 max_distance=0 type=6 face=0 edge=95 bbox=210.085,9.99998,42.3918,212.833,10,42.7352 type=6 face=0 edge=170 bbox=209.792,9.70676,42.3068,211.505,10.2932,43.0289\nstatus=2 max_distance=0 type=7 face=0 edge=0 bbox=216.366,9.99999,44.7866,216.366,10,44.7866 type=7 face=0 edge=0 bbox=216.063,9.77772,44.5777,216.507,10.2223,45.0223\nstatus=3 max_distance=0 type=6 face=0 edge=134 bbox=215.343,9.77772,44.5777,216.507,10.2223,45.1223\nstatus=3 max_distance=0 type=6 face=0 edge=136 bbox=216.285,10,44.7866,216.366,10,44.8\nstatus=3 max_distance=0 type=6 face=0 edge=136 bbox=216.285,10,44.7866,216.366,10,44.8\nstatus=3 max_distance=0 type=6 face=0 edge=134 bbox=215.343,9.77772,44.5777,216.507,10.2223,45.1223\nstatus=3 max_distance=0 type=6 face=0 edge=170 bbox=209.792,9.70676,42.3068,211.505,10.2932,43.0289\nstatus=3 max_distance=0 type=6 face=0 edge=170 bbox=209.792,9.70676,42.3068,211.505,10.2932,43.0289\n",
+      "stderr": ""
+    }
+  ],
+  "incident_geometry": {
+    "right_corner_join_fixed": [
+      {
+        "index": 15,
+        "xyz": [
+          215.434104454729,
+          10.0,
+          42.0
+        ],
+        "tolerance": 0.0105418598573893,
+        "faces": [
+          {
+            "index": 8,
+            "area": 120.72778881059244,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 14,
+            "area": 12.173207824714453,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 16,
+            "area": 0.7615058898172773,
+            "surface": "Plane"
+          },
+          {
+            "index": 29,
+            "area": 0.008070718951747463,
+            "surface": "Plane"
+          },
+          {
+            "index": 31,
+            "area": 144.68598949063283,
+            "surface": "OffsetSurface"
+          }
+        ]
+      },
+      {
+        "index": 29,
+        "xyz": [
+          214.093017114831,
+          10.0,
+          42.2
+        ],
+        "tolerance": 5.000001e-06,
+        "faces": [
+          {
+            "index": 14,
+            "area": 12.173207824714453,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 28,
+            "area": 8.16048638884972,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 30,
+            "area": 0.005504813865873185,
+            "surface": "Plane"
+          }
+        ]
+      },
+      {
+        "index": 30,
+        "xyz": [
+          214.544407750412,
+          10.0,
+          42.1420784308526
+        ],
+        "tolerance": 2.46239056879157e-05,
+        "faces": [
+          {
+            "index": 14,
+            "area": 12.173207824714453,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 29,
+            "area": 0.008070718951747463,
+            "surface": "Plane"
+          },
+          {
+            "index": 30,
+            "area": 0.005504813865873185,
+            "surface": "Plane"
+          },
+          {
+            "index": 31,
+            "area": 144.68598949063283,
+            "surface": "OffsetSurface"
+          }
+        ]
+      },
+      {
+        "index": 51,
+        "xyz": [
+          210.098398134462,
+          10.0,
+          45.5351999087198
+        ],
+        "tolerance": 5.00000001065814e-06,
+        "faces": [
+          {
+            "index": 27,
+            "area": 143.90245180005536,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 46,
+            "area": 0.2765605318531847,
+            "surface": "Plane"
+          },
+          {
+            "index": 47,
+            "area": 0.0365330508686994,
+            "surface": "Plane"
+          },
+          {
+            "index": 81,
+            "area": 58.2924990652535,
+            "surface": "BSplineSurface"
+          }
+        ]
+      },
+      {
+        "index": 52,
+        "xyz": [
+          215.565405658024,
+          10.0,
+          44.9
+        ],
+        "tolerance": 0.439887771143838,
+        "faces": [
+          {
+            "index": 27,
+            "area": 143.90245180005536,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 47,
+            "area": 0.0365330508686994,
+            "surface": "Plane"
+          },
+          {
+            "index": 48,
+            "area": 0.0009058915425152816,
+            "surface": "Plane"
+          },
+          {
+            "index": 76,
+            "area": 6.239488829285283,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 81,
+            "area": 58.2924990652535,
+            "surface": "BSplineSurface"
+          }
+        ]
+      },
+      {
+        "index": 53,
+        "xyz": [
+          216.366064674927,
+          10.0,
+          44.7866166775247
+        ],
+        "tolerance": 5.00000004322063e-06,
+        "faces": [
+          {
+            "index": 27,
+            "area": 143.90245180005536,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 40,
+            "area": 51.56969420139595,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 48,
+            "area": 0.0009058915425152816,
+            "surface": "Plane"
+          },
+          {
+            "index": 49,
+            "area": 0.05045706292843821,
+            "surface": "Plane"
+          }
+        ]
+      },
+      {
+        "index": 54,
+        "xyz": [
+          213.135585020915,
+          10.0,
+          42.35
+        ],
+        "tolerance": 0.00141420017672739,
+        "faces": [
+          {
+            "index": 28,
+            "area": 8.16048638884972,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 31,
+            "area": 144.68598949063283,
+            "surface": "OffsetSurface"
+          },
+          {
+            "index": 50,
+            "area": 8.790958176528111,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 51,
+            "area": 0.004143912811325402,
+            "surface": "Plane"
+          }
+        ]
+      },
+      {
+        "index": 55,
+        "xyz": [
+          213.796406924249,
+          10.0,
+          42.2549567988882
+        ],
+        "tolerance": 2.46239057032174e-05,
+        "faces": [
+          {
+            "index": 28,
+            "area": 8.16048638884972,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 30,
+            "area": 0.005504813865873185,
+            "surface": "Plane"
+          },
+          {
+            "index": 31,
+            "area": 144.68598949063283,
+            "surface": "OffsetSurface"
+          },
+          {
+            "index": 51,
+            "area": 0.004143912811325402,
+            "surface": "Plane"
+          }
+        ]
+      },
+      {
+        "index": 68,
+        "xyz": [
+          210.085181939446,
+          10.0,
+          42.7353588094137
+        ],
+        "tolerance": 0.32571571623252,
+        "faces": [
+          {
+            "index": 31,
+            "area": 144.68598949063283,
+            "surface": "OffsetSurface"
+          },
+          {
+            "index": 56,
+            "area": 0.004978297932062392,
+            "surface": "Plane"
+          },
+          {
+            "index": 57,
+            "area": 0.022839907216737676,
+            "surface": "Plane"
+          },
+          {
+            "index": 91,
+            "area": 17.566662207278572,
+            "surface": "BSplineSurface"
+          }
+        ]
+      },
+      {
+        "index": 69,
+        "xyz": [
+          212.832725497788,
+          10.0,
+          42.3918198529498
+        ],
+        "tolerance": 2.46239056663782e-05,
+        "faces": [
+          {
+            "index": 31,
+            "area": 144.68598949063283,
+            "surface": "OffsetSurface"
+          },
+          {
+            "index": 57,
+            "area": 0.022839907216737676,
+            "surface": "Plane"
+          },
+          {
+            "index": 58,
+            "area": 0.0003922590171370681,
+            "surface": "Plane"
+          },
+          {
+            "index": 83,
+            "area": 10.077189914628184,
+            "surface": "BSplineSurface"
+          }
+        ]
+      },
+      {
+        "index": 70,
+        "xyz": [
+          213.006541145506,
+          10.0,
+          42.3678160833206
+        ],
+        "tolerance": 0.00141420017672739,
+        "faces": [
+          {
+            "index": 31,
+            "area": 144.68598949063283,
+            "surface": "OffsetSurface"
+          },
+          {
+            "index": 50,
+            "area": 8.790958176528111,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 58,
+            "area": 0.0003922590171370681,
+            "surface": "Plane"
+          }
+        ]
+      },
+      {
+        "index": 96,
+        "xyz": [
+          216.284857473692,
+          10.0,
+          44.8
+        ],
+        "tolerance": 5.000001e-06,
+        "faces": [
+          {
+            "index": 40,
+            "area": 51.56969420139595,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 48,
+            "area": 0.0009058915425152816,
+            "surface": "Plane"
+          },
+          {
+            "index": 76,
+            "area": 6.239488829285283,
+            "surface": "BSplineSurface"
+          }
+        ]
+      },
+      {
+        "index": 103,
+        "xyz": [
+          212.855653577806,
+          10.0,
+          42.39
+        ],
+        "tolerance": 8.19535085398268e-06,
+        "faces": [
+          {
+            "index": 50,
+            "area": 8.790958176528111,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 58,
+            "area": 0.0003922590171370681,
+            "surface": "Plane"
+          },
+          {
+            "index": 83,
+            "area": 10.077189914628184,
+            "surface": "BSplineSurface"
+          }
+        ]
+      },
+      {
+        "index": 112,
+        "xyz": [
+          211.211716188623,
+          10.0,
+          42.6
+        ],
+        "tolerance": 5.000001e-06,
+        "faces": [
+          {
+            "index": 57,
+            "area": 0.022839907216737676,
+            "surface": "Plane"
+          },
+          {
+            "index": 83,
+            "area": 10.077189914628184,
+            "surface": "BSplineSurface"
+          },
+          {
+            "index": 91,
+            "area": 17.566662207278572,
+            "surface": "BSplineSurface"
+          }
+        ]
+      }
+    ],
+    "right_reference_corner_ready": [],
+    "right_extended_holes": []
+  },
+  "hashes": {
+    "audit_right_join.py": "5566435d4ec8556533f6cb5f9292b5272222a10556b7a5eba3353b420d484e73",
+    "inspect_right_join_faults.py": "d345649adb90b212b1956e74e21fe79a9eaa018855afda7598cf4285230b8d8d",
+    "relocate_right_corner_seam.py": "d71297d70cdf79e0b9386568fd23333df96587d7959d39ca74408d3fd6a39671",
+    "verify_right_seam_8.py": "b9a2acdb72b5d0c735e546205e0af93e9077964f2e5a10de98084279cae47a03",
+    "work/right_seam_8_fixed.brep": "db2d5ebc54728e9e3141219c4a0daf4833880dac4727f3c9273fab20338a9fd3",
+    "work/right_reference_corner_ready.brep": "f74b2867661a45176e0a36ac9754657673aeb595398bbbdc49f3e8ace522d559",
+    "work/right_extended_holes.brep": "154c07e7306e49426492dacfa7e8eb1435bdce1f8c4684c7e8801deb4e012ec9",
+    "verify_right_seam_8_boundary.py": "0ca4e5cebdd1f8bf82fb904e2722ee47fd5eae5d4f31e028d36c96219abfe513",
+    "right_reference_probe_points.json": "8ab5b25fd7e9ff8fe2b73275e4c6ff5653b0c3350760853fc5bd2452bb6fda60",
+    "trace_right_seam_material.py": "394d378016b687579dec4b1d3b2a3a92623dae7448457abe8d064d6db4c2338c",
+    "trace_right_corner_material.py": "96400a1b1c715c8405e2152606a3d99a270bd70583765c328d8b1b164d63ac4b"
+  },
+  "verify_right_seam_8": {
+    "passed": true,
+    "sides": [
+      {
+        "side": "right",
+        "geometry": {
+          "valid": true,
+          "closed": true,
+          "solids": 1,
+          "faces": 178,
+          "volume": 4212.068350791384,
+          "area": 4650.277189982228,
+          "bbox": [
+            142.0213914894557,
+            -31.988632969445668,
+            39.91260425060557,
+            223.99147969148157,
+            26.55538948693165,
+            57.76328710429971
+          ],
+          "orientation": "Forward",
+          "bop": "passed"
+        },
+        "candidate_sha256": "db2d5ebc54728e9e3141219c4a0daf4833880dac4727f3c9273fab20338a9fd3",
+        "samples": [
+          {
+            "point": [
+              204.0,
+              -30.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -30.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -30.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -30.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -30.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -20.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -20.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -20.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -20.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -20.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -10.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -10.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -10.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -10.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -10.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -5.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -5.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -5.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -5.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -5.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -1.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -1.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -1.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              -1.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              1.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              1.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              1.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              1.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              2.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              2.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              2.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              2.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              2.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              3.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              3.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              3.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              3.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              3.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              4.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              4.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              4.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              4.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              4.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              5.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              5.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              5.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              5.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              5.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -30.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -30.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -30.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -30.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -30.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -20.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -20.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -20.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -20.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -20.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -10.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -10.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -10.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -10.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -10.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -5.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -5.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -5.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -5.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -5.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -1.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -1.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -1.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              -1.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              1.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              1.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              1.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              1.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              2.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              2.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              2.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              2.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              2.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              3.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              3.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              3.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              3.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              3.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              4.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              4.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              4.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              4.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              4.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              5.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              5.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              5.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              5.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              205.0,
+              5.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -30.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -30.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -30.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -30.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -30.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -20.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -20.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -20.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -20.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -20.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -10.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -10.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -10.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -10.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -10.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -5.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -5.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -5.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -5.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -5.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -1.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -1.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -1.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              -1.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              1.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              1.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              1.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              1.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              2.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              2.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              2.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              2.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              2.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              3.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              3.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              3.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              3.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              3.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              4.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              4.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              4.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              4.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              4.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              5.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              5.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              5.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              5.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              206.0,
+              5.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -30.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -30.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -30.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -30.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -30.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -20.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -20.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -20.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -20.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -20.0,
+              47.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -10.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -10.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -10.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -10.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -10.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -5.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -5.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -5.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -5.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -5.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -1.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -1.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -1.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              -1.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              1.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              1.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              1.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              1.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              2.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              2.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              2.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              2.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              2.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              3.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              3.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              3.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              3.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              3.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              4.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              4.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              4.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              4.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              4.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              5.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              5.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              5.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              5.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              207.0,
+              5.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -30.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -30.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -30.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -30.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -30.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -20.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -20.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -20.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -20.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -20.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -10.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -10.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -10.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -10.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -10.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -5.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -5.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -5.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -5.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -5.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -1.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -1.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -1.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              -1.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              0.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              0.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              0.0,
+              47.35
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              1.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              1.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              1.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              1.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              2.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              2.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              2.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              2.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              2.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              2.0,
+              47.35
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              2.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              3.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              3.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              3.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              3.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              3.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              4.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              4.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              4.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              4.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              4.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              4.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              5.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              5.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              5.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              5.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              5.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              6.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              6.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              0.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              0.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              0.0,
+              47.35
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              2.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              2.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              2.0,
+              47.35
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              4.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              4.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              6.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              6.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              0.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              0.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              0.0,
+              47.35
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              2.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              2.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              4.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              4.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              6.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              6.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              0.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              0.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              0.0,
+              47.35
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              2.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              2.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              4.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              4.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              6.0,
+              45.25
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              6.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -30.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -30.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -30.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -30.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -30.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -20.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -20.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -20.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -20.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -20.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -10.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -10.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -10.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -10.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -10.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -5.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -5.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -5.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -5.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -5.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -1.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -1.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -1.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              -1.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              1.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              1.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              1.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              1.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              2.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              2.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              2.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              2.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              2.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              3.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              3.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              3.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              3.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              3.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              4.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              4.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              4.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              4.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              4.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              5.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              5.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              5.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              5.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              221.0,
+              5.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -30.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -30.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -30.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -30.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -30.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -20.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -20.0,
+              45.5
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -20.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -20.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -20.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -10.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -10.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -10.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -10.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -10.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -5.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -5.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -5.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -5.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -5.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -1.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -1.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -1.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              -1.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              1.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              1.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              1.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              1.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              1.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              2.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              2.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              2.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              2.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              2.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              3.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              3.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              3.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              3.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              3.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              4.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              4.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              4.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              4.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              4.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              5.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              5.0,
+              45.5
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              5.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              5.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              222.0,
+              5.0,
+              47.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          }
+        ],
+        "sample_returncode": 0,
+        "counts": {
+          "total": 386,
+          "returned": 386,
+          "missing": 0,
+          "extra": 0,
+          "deep_mismatches": 0,
+          "max_distance": 0
+        },
+        "holes": 0,
+        "sections": [
+          {
+            "z": 46.0,
+            "wires": [
+              {
+                "closed": true,
+                "edges": 19,
+                "length": 252.35769782374854
+              },
+              {
+                "closed": true,
+                "edges": 7,
+                "length": 30.000000000000174
+              }
+            ],
+            "edge_count": 26,
+            "max_endpoint_join": 0.0,
+            "endpoint_tolerance": 1e-05,
+            "all_edges_accounted": true
+          },
+          {
+            "z": 47.35,
+            "wires": [
+              {
+                "closed": true,
+                "edges": 20,
+                "length": 184.87875567228897
+              },
+              {
+                "closed": true,
+                "edges": 7,
+                "length": 30.000000000000174
+              }
+            ],
+            "edge_count": 27,
+            "max_endpoint_join": 0.0,
+            "endpoint_tolerance": 1e-05,
+            "all_edges_accounted": true
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "verify_right_seam_8_boundary": {
+    "passed": false,
+    "sides": [
+      {
+        "side": "right",
+        "geometry": {
+          "valid": true,
+          "closed": true,
+          "solids": 1,
+          "faces": 178,
+          "volume": 4212.068350791384,
+          "area": 4650.277189982228,
+          "bbox": [
+            142.0213914894557,
+            -31.988632969445668,
+            39.91260425060557,
+            223.99147969148157,
+            26.55538948693165,
+            57.76328710429971
+          ],
+          "orientation": "Forward",
+          "bop": "passed"
+        },
+        "candidate_sha256": "db2d5ebc54728e9e3141219c4a0daf4833880dac4727f3c9273fab20338a9fd3",
+        "samples": [
+          {
+            "point": [
+              204.0,
+              7.8,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              7.8,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              7.8,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              7.8,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              7.8,
+              44.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              7.8,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              7.8,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              7.8,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              7.8,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              7.8,
+              48.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              7.8,
+              50.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              7.8,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.0,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.0,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.0,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.0,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.0,
+              44.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.0,
+              48.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.0,
+              50.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.2,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.2,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.2,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.2,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.2,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": false,
+            "distance": 0.414543923399
+          },
+          {
+            "point": [
+              204.0,
+              8.2,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": false,
+            "distance": 0.0432826359439
+          },
+          {
+            "point": [
+              204.0,
+              8.2,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.2,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.2,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.2,
+              48.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.2,
+              50.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              8.2,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              9.0,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              9.0,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              9.0,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              9.0,
+              43.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": false,
+            "distance": 1.13332304173
+          },
+          {
+            "point": [
+              204.0,
+              9.0,
+              44.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              9.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              9.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              9.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              9.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              9.0,
+              48.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              9.0,
+              50.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              9.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              10.0,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              10.0,
+              42.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": false,
+            "distance": 1.49553328565
+          },
+          {
+            "point": [
+              204.0,
+              10.0,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              10.0,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              10.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": false,
+            "distance": 0.205924599164
+          },
+          {
+            "point": [
+              204.0,
+              10.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              10.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              10.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              10.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              10.0,
+              48.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              10.0,
+              50.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              204.0,
+              10.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              7.8,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              7.8,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              7.8,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              7.8,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              7.8,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              7.8,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              7.8,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              7.8,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              7.8,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              7.8,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              7.8,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              7.8,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.0,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.0,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.0,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.0,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.0,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.0,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.2,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.2,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.2,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.2,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.2,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.2,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.2,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.2,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.2,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.2,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.2,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              8.2,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              9.0,
+              41.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": false,
+            "distance": 2.18523009327
+          },
+          {
+            "point": [
+              208.0,
+              9.0,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              9.0,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              9.0,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              9.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              9.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              9.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              9.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              9.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              9.0,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              9.0,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              9.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              10.0,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              10.0,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              10.0,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              10.0,
+              43.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              10.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              10.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              10.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              10.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              10.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              10.0,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              10.0,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              208.0,
+              10.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              7.8,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              7.8,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              7.8,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              7.8,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              7.8,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              7.8,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              7.8,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              7.8,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": false,
+            "distance": 0.232466215542
+          },
+          {
+            "point": [
+              212.0,
+              7.8,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              7.8,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              7.8,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              7.8,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.0,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.0,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.0,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.0,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.0,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": false,
+            "distance": 0.165855102091
+          },
+          {
+            "point": [
+              212.0,
+              8.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.0,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.0,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.2,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.2,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.2,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.2,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.2,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.2,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.2,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.2,
+              46.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": false,
+            "distance": 0.0967526022322
+          },
+          {
+            "point": [
+              212.0,
+              8.2,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.2,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.2,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              8.2,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              9.0,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              9.0,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              9.0,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              9.0,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              9.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              9.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              9.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              9.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              9.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              9.0,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              9.0,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              9.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              10.0,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              10.0,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              10.0,
+              42.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              10.0,
+              43.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              10.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              10.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              10.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              10.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              10.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              10.0,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              10.0,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              212.0,
+              10.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              7.8,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              7.8,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              7.8,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              7.8,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              7.8,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              7.8,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              7.8,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              7.8,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              7.8,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              7.8,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              7.8,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              7.8,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.0,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.0,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.0,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.0,
+              43.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.0,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.0,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.2,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.2,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.2,
+              42.6
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.2,
+              43.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.2,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.2,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.2,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.2,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.2,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.2,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.2,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              8.2,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              9.0,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              9.0,
+              42.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              9.0,
+              42.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              9.0,
+              43.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              9.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              9.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              9.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              9.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              9.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              9.0,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              9.0,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              9.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              10.0,
+              41.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              10.0,
+              42.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              10.0,
+              42.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              10.0,
+              43.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              10.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              10.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              10.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              10.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              10.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              10.0,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              10.0,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              216.0,
+              10.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              7.8,
+              41.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              7.8,
+              42.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              7.8,
+              42.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              7.8,
+              43.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              7.8,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              7.8,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              7.8,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              7.8,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              7.8,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              7.8,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              7.8,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              7.8,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.0,
+              41.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.0,
+              42.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.0,
+              42.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.0,
+              43.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.0,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.0,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.0,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.0,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.2,
+              41.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.2,
+              42.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.2,
+              42.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.2,
+              43.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.2,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.2,
+              44.8
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.2,
+              45.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.2,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.2,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.2,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.2,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              8.2,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              9.0,
+              41.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              9.0,
+              42.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              9.0,
+              42.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              9.0,
+              43.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              9.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              9.0,
+              44.8
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              9.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              9.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              9.0,
+              47.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              9.0,
+              48.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": false,
+            "distance": 2.83179256263
+          },
+          {
+            "point": [
+              220.0,
+              9.0,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              9.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              10.0,
+              41.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              10.0,
+              42.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              10.0,
+              42.6
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              10.0,
+              43.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              10.0,
+              44.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": true,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              10.0,
+              44.8
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              10.0,
+              45.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              10.0,
+              46.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              10.0,
+              47.0
+            ],
+            "reference_inside": true,
+            "candidate_inside": false,
+            "distance": 2.39887831798
+          },
+          {
+            "point": [
+              220.0,
+              10.0,
+              48.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              10.0,
+              50.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          },
+          {
+            "point": [
+              220.0,
+              10.0,
+              54.0
+            ],
+            "reference_inside": false,
+            "candidate_inside": false,
+            "distance": 0.0
+          }
+        ],
+        "sample_returncode": 0,
+        "counts": {
+          "total": 300,
+          "returned": 300,
+          "missing": 12,
+          "extra": 0,
+          "deep_mismatches": 10,
+          "max_distance": 2.83179256263
+        },
+        "holes": 0,
+        "sections": [
+          {
+            "z": 46.0,
+            "wires": [
+              {
+                "closed": true,
+                "edges": 19,
+                "length": 252.35769782374854
+              },
+              {
+                "closed": true,
+                "edges": 7,
+                "length": 30.000000000000174
+              }
+            ],
+            "edge_count": 26,
+            "max_endpoint_join": 0.0,
+            "endpoint_tolerance": 1e-05,
+            "all_edges_accounted": true
+          },
+          {
+            "z": 47.35,
+            "wires": [
+              {
+                "closed": true,
+                "edges": 20,
+                "length": 184.87875567228897
+              },
+              {
+                "closed": true,
+                "edges": 7,
+                "length": 30.000000000000174
+              }
+            ],
+            "edge_count": 27,
+            "max_endpoint_join": 0.0,
+            "endpoint_tolerance": 1e-05,
+            "all_edges_accounted": true
+          }
+        ],
+        "passed": false
+      }
+    ]
+  },
+  "passed": false,
+  "trace_right_seam_material": {
+    "right_extended_holes": {
+      "code": 0,
+      "stdout": "204 8 44.8 1 0 0.0825458044973\n204 8.2 44 1 0 0.756259146427\n204 8.2 44.8 1 0 0.0432826359439\n204 9 43 1 0 1.13332304173\n204 10 42 1 0 1.49553328565\n204 10 44 1 0 0.205924599164\n208 9 41 1 0 2.18523009327\n212 7.8 46 1 1 0\n212 8 46 1 1 0\n212 8.2 46 1 1 0\n220 9 48 1 0 2.82830394086\n220 10 47 1 0 2.39887831798\n",
+      "stderr": ""
+    },
+    "right_reference_corner_ready": {
+      "code": 0,
+      "stdout": "204 8 44.8 1 1 0\n204 8.2 44 1 0 0.288942556881\n204 8.2 44.8 1 1 0\n204 9 43 1 0 0.845059860616\n204 10 42 1 0 1.41763648921\n204 10 44 1 0 0\n208 9 41 1 0 2.1880145323\n212 7.8 46 1 1 0\n212 8 46 1 1 0\n212 8.2 46 1 1 0\n220 9 48 1 0 2.85224471272\n220 10 47 1 0 2.40517025028\n",
+      "stderr": ""
+    },
+    "split_right": {
+      "code": 0,
+      "stdout": "204 8 44.8 1 0 0.0825458044973\n204 8.2 44 1 0 0.756259146427\n204 8.2 44.8 1 0 0.0432826359439\n204 9 43 1 0 1.13332304173\n204 10 42 1 0 1.49553328565\n204 10 44 1 0 0.205924599164\n208 9 41 1 0 2.18523009327\n212 7.8 46 1 1 0\n212 8 46 1 1 0\n212 8.2 46 1 1 0\n220 9 48 1 0 2.82830394086\n220 10 47 1 0 2.39887831798\n",
+      "stderr": ""
+    }
+  },
+  "trace_right_corner_material": {
+    "right_reference_web_continuity": {
+      "code": 0,
+      "stdout": "204 8 44.8 1 1 0\n204 8.2 44 1 0 0.288942556881\n204 8.2 44.8 1 1 0\n204 9 43 1 0 0.845059860616\n204 10 42 1 0 1.41763648921\n204 10 44 1 0 0\n208 9 41 1 0 2.1880145323\n212 7.8 46 1 1 0\n212 8 46 1 1 0\n212 8.2 46 1 1 0\n220 9 48 1 0 2.85224471272\n220 10 47 1 0 2.40517025028\n",
+      "stderr": ""
+    },
+    "right_reference_corner_fixed": {
+      "code": 0,
+      "stdout": "204 8 44.8 1 1 0\n204 8.2 44 1 0 0.288942556881\n204 8.2 44.8 1 1 0\n204 9 43 1 0 0.845059860616\n204 10 42 1 0 1.41763648921\n204 10 44 1 0 0\n208 9 41 1 0 2.1880145323\n212 7.8 46 1 1 0\n212 8 46 1 1 0\n212 8.2 46 1 1 0\n220 9 48 1 0 2.85224471272\n220 10 47 1 0 2.40517025028\n",
+      "stderr": ""
+    },
+    "right_corner_strip_solid": {
+      "code": 0,
+      "stdout": "204 8 44.8 1 1 0\n204 8.2 44 1 0 0.288942556881\n204 8.2 44.8 1 1 0\n204 9 43 1 0 0.845059860616\n204 10 42 1 0 1.41763648921\n204 10 44 1 0 0\n208 9 41 1 0 2.1880145323\n212 7.8 46 1 1 0\n212 8 46 1 1 0\n212 8.2 46 1 1 0\n220 9 48 1 0 2.85224471272\n220 10 47 1 0 2.40517025028\n",
+      "stderr": ""
+    },
+    "right_corner_microedge": {
+      "code": 0,
+      "stdout": "204 8 44.8 1 1 0\n204 8.2 44 1 0 0.288942556881\n204 8.2 44.8 1 1 0\n204 9 43 1 0 0.845059860616\n204 10 42 1 0 1.41763648921\n204 10 44 1 0 0\n208 9 41 1 0 2.1880145323\n212 7.8 46 1 1 0\n212 8 46 1 1 0\n212 8.2 46 1 1 0\n220 9 48 1 0 2.85224471272\n220 10 47 1 0 2.40517025028\n",
+      "stderr": ""
+    }
+  }
+}

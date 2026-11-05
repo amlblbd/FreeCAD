@@ -1,0 +1,24 @@
+{
+  "file": "B_pillar_stage4_transition.FCStd",
+  "sha256": "f5a345a11bbc8baf626c9d0f7febfe363d78a49d75659438f728f10a69e2cbe7",
+  "geometry": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 851,
+    "volume": 481593.13792430965,
+    "area": 401189.2280649318,
+    "bbox": [
+      -223.50589749118282,
+      -31.93398851627967,
+      0.0,
+      229.09570061,
+      32.978771210767135,
+      614.9115208938176
+    ],
+    "orientation": "Forward"
+  },
+  "status": "saved",
+  "source_stage3_sha256": "69de3d903ea71a9f4ab56e2e0be985481a74d0512318eecc225457afc897d9a0",
+  "source_stage3_unchanged": true
+}

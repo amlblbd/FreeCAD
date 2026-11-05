@@ -1,0 +1,142 @@
+{
+  "passed": true,
+  "input_sha256": "2e89e65ac2d8601e84276169bc821f26e02ebae37f128ba57786d7d4fbaaaa4e",
+  "local_sha256": "c071e39e5d580d1034cf5f379bea8efbb96816f9d13325eb7130940b5cbaf9f8",
+  "assembly": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 1596,
+    "bop": "passed"
+  },
+  "reload": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 1596,
+    "bop": "passed"
+  },
+  "keyholes": {
+    "TypicalMount": true,
+    "MiddleMount": true,
+    "LowerMount": true,
+    "AsymmetricMount": true,
+    "UpperAsymmetricMount": true
+  },
+  "post_roots": {
+    "ForwardPost": true,
+    "UpperForwardPost": true
+  },
+  "file": "B_pillar_stage5_four_ribs.FCStd",
+  "sha256": "553e5c1c1a9561f15fc953db6d5c8ccea653767f32ab1bcae30b24534afe2313",
+  "source_hashes": {
+    "MountFeature.py": "35e7e22f04b3d271a89d0528eab0e2589d4af8b94adf67447b064c9cddc0b4c7",
+    "MountUnion.py": "171b7954b49d11992826dd64deee003522a25654ccba46c04f2e520a08ad6bab",
+    "AsymmetricMount.py": "d3fa652f9811d1f770beb25af0e6f2bac121409c6232f0cdee5e14dcb0685dc6",
+    "ClipPost.py": "f42faf85c0fdeae5f3e012997a90043445c101ceeccccd1970c7774e32af5ca7",
+    "LowerPad.py": "7bf14ba7030b17a706e3575419f89ce8557947290290d6c0e6daaeb70dc09e7d",
+    "RightLowerReturn.py": "d767362f3de5ae6ee0a763e9d419baca1e89b116084cad29db95c5457c3a8530",
+    "UpperMount.py": "378cfba4e4ca3629f8ba1b21bb4f3591ea7e982a453cc93f40c8b23c94d5a7d1",
+    "UpperPost.py": "3f9f486c5d2b9c9d6a4d8a9f1782be13b6745fbdc3cbdad9edd58a778cf830ad",
+    "UpperPad.py": "4a3c53d1d19dcf260fd59970d976e2c473be2640a5cccd66e16940fbd299924d",
+    "UpperReturn.py": "3829c354523cf310a100e778ff16a5b4e9450d5e1e0f631a18504ee82eddb32e",
+    "TransverseRib.py": "a61c7f5de9bbd64b86489737a25c6ae009174db5ad9f6127e0018ff0d89c24b4",
+    "SecondRib.py": "edb609a6420d5a2ec181ac43ff4bcbe2b128fc122de2b034061743f19c9a76cd",
+    "ThirdRib.py": "abf3b110a09627c0463794d13c2c11f41a70b32ecba9b4108ef3daaeb2cfefdc",
+    "FourthRib.py": "4f70e646a62c63f36cda89294fd8de487c0492c742093c2f35df58f19c827c71",
+    "prepare_fourth_rib.py": "4dc33d924559aa9984a61407ebf0e766da37c1bdeaa8e7a5112b2a0d221efb3f",
+    "build_fourth_rib_local.py": "6dad7826bdd6e3b1094933a2ae2b6ee4a33a5e4cae8e0280c2ab9b7dba181591",
+    "check_fourth_rib_connection.py": "09619375346e073e928633ce15382eee8ac6e638d119794dce57ffd0810546fe",
+    "assemble_fourth_rib.py": "3965b338f7f266b54b6a427ae8310fb42c9b65d51a5e0706e8e2c08b7300e35e",
+    "preview_fourth_rib.py": "77d2421ddccbfb0247e216d4c748a30bdbe4f0a64d084a8469a0c759d8c48e90",
+    "archive_fourth_rib.py": "c6e0950fafaf48d81682ba9fd7916f479bc417978dc495df56d07ba2d397ed09",
+    "OpenFourRibs.FCMacro": "b39d3cb235b5b3033970e9e50ce3cd0851f2f67c8fdc6eb6377a663457af4757"
+  },
+  "local_validation": {
+    "passed": true,
+    "rib": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 167,
+      "volume": 1292.3970155052532,
+      "bop": "passed"
+    },
+    "thickness_trial": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 167,
+      "volume": 1550.8764186063017,
+      "bop": "passed"
+    },
+    "contact_volume": 81.70983375658898,
+    "local_union": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 90,
+      "volume": 5359.469288860227,
+      "bop": "passed"
+    },
+    "reload": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 90,
+      "volume": 5359.469288860226,
+      "bop": "passed"
+    },
+    "file": "B_pillar_stage5_fourth_rib_local.FCStd",
+    "sha256": "c071e39e5d580d1034cf5f379bea8efbb96816f9d13325eb7130940b5cbaf9f8"
+  },
+  "connection_validation": {
+    "passed": true,
+    "stations": [
+      {
+        "x": -5,
+        "overlap_length": 0.3702662060119408
+      },
+      {
+        "x": 15,
+        "overlap_length": 0.3590714982139076
+      },
+      {
+        "x": 40,
+        "overlap_length": 0.3732365145636578
+      },
+      {
+        "x": 65,
+        "overlap_length": 0.35002475833058355
+      },
+      {
+        "x": 95,
+        "overlap_length": 0.3444425686545287
+      },
+      {
+        "x": 125,
+        "overlap_length": 0.3383843155106021
+      },
+      {
+        "x": 155,
+        "overlap_length": 0.3348505729141493
+      },
+      {
+        "x": 178,
+        "overlap_length": 0.2570278547070828
+      }
+    ],
+    "new_material": true
+  },
+  "profile_sha256": "bfcd504a4d8b2e9950f186edd6015f1d156c2134f7da477a0b330ccd19439b48",
+  "preview_sha256": "2b8a3a5f3916472d50196815caf20789cfa1300df9005b5b1e4606f83ba176bb",
+  "reference_sha256": "9e40f9d7a7d76bdfa60b36d3c8cde70897a0b60098b3a929ef30aa9fe588bb72",
+  "shell_sha256": "80d99f3295ed984e2262df5207f0bcbd64c6c5ebec98a706d8903c30aaa53ea0",
+  "completed_rib_datums": [
+    336.638786,
+    358.638786,
+    388.638786,
+    442.638786
+  ],
+  "scope": "Fourth independent transverse rib at Z442.638786; earlier ribs preserved, constant 1 mm thickness and 0.35 mm whole-outline allowance. Remaining candidate ribs and other local structures pending."
+}

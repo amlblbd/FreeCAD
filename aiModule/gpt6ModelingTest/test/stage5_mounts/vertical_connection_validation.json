@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "stations": [
+    {
+      "z": 15,
+      "overlap": 0.35291242531199174
+    },
+    {
+      "z": 25,
+      "overlap": 0.34816307383394474
+    },
+    {
+      "z": 35,
+      "overlap": 0.3479641804048157
+    },
+    {
+      "z": 45,
+      "overlap": 0.3658643513054116
+    },
+    {
+      "z": 55,
+      "overlap": 0.3467157038211184
+    },
+    {
+      "z": 65,
+      "overlap": 0.31066564316923717
+    }
+  ],
+  "contact_volume": 22.679157053189893,
+  "rib_volume": 528.8753236090499,
+  "file": "B_pillar_stage5_vertical_connected.FCStd",
+  "sha256": "19cb5fe1c8f2a5cb74b376ab5608fce6f928e459d378988be8fa7c7506c7d46c"
+}

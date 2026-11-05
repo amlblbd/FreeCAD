@@ -1,0 +1,319 @@
+{
+  "passed": true,
+  "file": "B_pillar_stage5_top_details.FCStd",
+  "sha256": "8c58a2ead51226b0dda1ff81ff3ce229eacc9b20b441fdc9704d527c8837280a",
+  "features": [
+    {
+      "name": "TypicalMount",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 134.31256,
+        "DatumY": -12.716769,
+        "DatumZ": 411.338786,
+        "Wall": 2.5,
+        "HoleHeight": 8.2
+      }
+    },
+    {
+      "name": "MiddleMount",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 15.312560000002222,
+        "DatumY": -12.716769,
+        "DatumZ": 301.23878599999995,
+        "Wall": 2.5,
+        "HoleHeight": 8.2
+      }
+    },
+    {
+      "name": "LowerMount",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": -99.68744000000073,
+        "DatumY": -12.716769,
+        "DatumZ": 48.33878600000003,
+        "Wall": 2.5,
+        "HoleHeight": 8.2
+      }
+    },
+    {
+      "name": "AsymmetricMount",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 134.31256,
+        "DatumY": -13.716769,
+        "DatumZ": 50.638786,
+        "Wall": 2.5,
+        "HoleHeight": 9.2
+      }
+    },
+    {
+      "name": "UpperAsymmetricMount",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 61.31256,
+        "DatumY": -8.716769,
+        "DatumZ": 524.938786,
+        "Wall": 2.5,
+        "HoleHeight": 9.2
+      }
+    },
+    {
+      "name": "TypicalTransverseRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 70.0,
+        "DatumY": 0.0,
+        "DatumZ": 336.638786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "SecondTransverseRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 70.0,
+        "DatumY": 0.0,
+        "DatumZ": 358.638786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "ThirdTransverseRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 70.0,
+        "DatumY": 0.0,
+        "DatumZ": 388.638786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "FourthTransverseRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 70.0,
+        "DatumY": 0.0,
+        "DatumZ": 442.638786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "FifthTransverseRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 70.0,
+        "DatumY": 0.0,
+        "DatumZ": 472.638786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "SixthTransverseRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 70.0,
+        "DatumY": 0.0,
+        "DatumZ": 501.638786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "SeventhTransverseRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 70.0,
+        "DatumY": 0.0,
+        "DatumZ": 566.638786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "EighthTransverseRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 70.0,
+        "DatumY": 0.0,
+        "DatumZ": 275.878517,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "NinthTransverseRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 70.0,
+        "DatumY": 0.0,
+        "DatumZ": 145.638786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "TenthTransverseRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 70.0,
+        "DatumY": 0.0,
+        "DatumZ": 116.061537,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "LowerObliqueRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "Thickness": 1.0
+      }
+    },
+    {
+      "name": "VerticalRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": -173.18744,
+        "DatumY": 0.0,
+        "DatumZ": 0.0,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "TopTransverseRib",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 70.0,
+        "DatumY": 0.0,
+        "DatumZ": 591.638786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "LeftTopPlate1",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 20.0,
+        "DatumY": 0.0,
+        "DatumZ": 588.438786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "LeftTopPlate2",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 20.0,
+        "DatumY": 0.0,
+        "DatumZ": 591.638786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "LeftTopPlate3",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 20.0,
+        "DatumY": 0.0,
+        "DatumZ": 593.438786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "RightTopPlate1",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 197.0,
+        "DatumY": 0.0,
+        "DatumZ": 588.138786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "RightTopPlate2",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 197.0,
+        "DatumY": 0.0,
+        "DatumZ": 591.638786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    },
+    {
+      "name": "RightTopPlate3",
+      "valid": true,
+      "solids": 1,
+      "parameters": {
+        "DatumX": 197.0,
+        "DatumY": 0.0,
+        "DatumZ": 593.138786,
+        "Thickness": 1.0,
+        "ConnectionAllowance": 0.35
+      }
+    }
+  ],
+  "trials": [
+    {
+      "name": "TypicalTransverseRib",
+      "thickness_1_to_1_2": true,
+      "datum_x_shift_2": true
+    },
+    {
+      "name": "VerticalRib",
+      "thickness_1_to_1_2": true,
+      "datum_x_shift_2": true
+    },
+    {
+      "name": "LeftTopPlate1",
+      "thickness_1_to_1_2": true,
+      "datum_x_shift_2": true
+    },
+    {
+      "name": "RightTopPlate3",
+      "thickness_1_to_1_2": true,
+      "datum_x_shift_2": true
+    }
+  ],
+  "final_shape": {
+    "valid": true,
+    "solids": 1,
+    "closed": true
+  },
+  "scope": "Stored dimensions and isolated parameter trials; not a full assembly parameter sweep or full reference accuracy check"
+}

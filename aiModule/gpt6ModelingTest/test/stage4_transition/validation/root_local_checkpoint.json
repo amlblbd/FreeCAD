@@ -1,0 +1,166 @@
+{
+  "scope": "Independent local assemblies only; body connection not accepted",
+  "passed": true,
+  "sides": [
+    {
+      "side": "left",
+      "geometry": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 52,
+        "volume": 1114.2949376871738,
+        "area": 1388.1283442785934,
+        "bbox": [
+          -223.50436300432898,
+          -31.9448060342339,
+          39.996908317310194,
+          -201.40830589909848,
+          18.364238622243256,
+          45.30004296687179
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      },
+      "witnesses": [
+        {
+          "point": [
+            -205,
+            -20,
+            44
+          ],
+          "inside": true
+        },
+        {
+          "point": [
+            -204,
+            -20,
+            44
+          ],
+          "inside": true
+        },
+        {
+          "point": [
+            -205,
+            -10,
+            44
+          ],
+          "inside": true
+        },
+        {
+          "point": [
+            -222,
+            -10,
+            44
+          ],
+          "inside": true
+        }
+      ],
+      "hole_residual_volume": 0.0,
+      "passed": true
+    },
+    {
+      "side": "right",
+      "geometry": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 50,
+        "volume": 1124.8393719497649,
+        "area": 1378.0661001603003,
+        "bbox": [
+          202.9073304862221,
+          -31.988632969445668,
+          39.989370191428996,
+          223.503948298222,
+          14.943162256184959,
+          47.860629808571005
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      },
+      "witnesses": [
+        {
+          "point": [
+            207,
+            -20,
+            46
+          ],
+          "inside": true
+        },
+        {
+          "point": [
+            206,
+            -20,
+            46
+          ],
+          "inside": true
+        },
+        {
+          "point": [
+            207,
+            -10,
+            46
+          ],
+          "inside": true
+        },
+        {
+          "point": [
+            222,
+            -10,
+            46
+          ],
+          "inside": true
+        }
+      ],
+      "hole_residual_volume": 0.0,
+      "passed": true
+    }
+  ],
+  "reload": [
+    {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 52,
+      "volume": 1114.2949376871736,
+      "area": 1388.1283442785934,
+      "bbox": [
+        -223.50436300432898,
+        -31.9448060342339,
+        39.996908317310194,
+        -201.40830589909848,
+        18.364238622243256,
+        45.30004296687179
+      ],
+      "orientation": "Forward",
+      "bop": "passed"
+    },
+    {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 50,
+      "volume": 1124.8393719497626,
+      "area": 1378.066100160298,
+      "bbox": [
+        202.9073304862221,
+        -31.988632969445668,
+        39.989370191428996,
+        223.503948298222,
+        14.943162256184959,
+        47.860629808571005
+      ],
+      "orientation": "Forward",
+      "bop": "passed"
+    }
+  ],
+  "output_sha256": "95eb3519c46ea763e271b81524ac623570ca728045c100163973de44602cf525",
+  "scripts": {
+    "root_patch_trial.py": "8016919f085317e4c766b2b3add3481ed34ed6bf2514b36aeef0e7df2046a4a9",
+    "root_profile_trial.py": "6d603d55ac18d797d7a65952106c01145dddee4dab1f23e468e3d2e59384e0b3",
+    "root_assembly_trial.py": "97b402f509f88a65bac1d5a9a0e734681cc1d4289ea130da05073a5cdd84a70c",
+    "package_root_assemblies.py": "f21c726b64a4bb9e9f74365d3a11ec228ee2b5da1a90f7fdaf3f05f83bc6b1aa"
+  },
+  "full_body_accepted": false
+}

@@ -1,0 +1,57 @@
+{
+  "sides": [
+    {
+      "side": "left",
+      "precision": 0.02,
+      "mode": "small",
+      "returncode": 0,
+      "stdout": "small_edges_changed=1 failed=0\nvalid=1\n",
+      "stderr": "",
+      "geometry": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 197,
+        "volume": 3878.2692689415258,
+        "area": 5222.144143771455,
+        "bbox": [
+          -223.5043630040359,
+          -31.921919936399664,
+          39.99732491570812,
+          -139.09273590207454,
+          23.92410677388276,
+          55.0
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      }
+    },
+    {
+      "side": "right",
+      "precision": 0.001,
+      "mode": "continuity",
+      "returncode": 0,
+      "stdout": "continuity_changed=1\nvalid=1\n",
+      "stderr": "",
+      "geometry": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 221,
+        "volume": 4068.389707358111,
+        "area": 4894.682376324399,
+        "bbox": [
+          142.0213914894557,
+          -31.858450466938905,
+          39.99999999999997,
+          229.09570061,
+          26.55538948693165,
+          55.00000000000001
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      }
+    }
+  ],
+  "passed": true
+}

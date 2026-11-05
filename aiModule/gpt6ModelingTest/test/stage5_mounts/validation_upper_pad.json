@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "input_sha256": "8d91392d18f2a592347a1e27f05b8edafb7e4b0b697a2fa9f67cb9f6bd8a3431",
+  "local_sha256": "e561d1bbad705aaf7957f1ed1b6da2312d9822d654283f5a51f347670ab0eb88",
+  "assembly": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 1211,
+    "bop": "passed"
+  },
+  "reload": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 1211,
+    "bop": "passed"
+  },
+  "keyholes": {
+    "TypicalMount": true,
+    "MiddleMount": true,
+    "LowerMount": true,
+    "AsymmetricMount": true,
+    "UpperAsymmetricMount": true
+  },
+  "post_roots": {
+    "ForwardPost": true,
+    "UpperForwardPost": true
+  },
+  "file": "B_pillar_stage5_upper_pad.FCStd",
+  "sha256": "3d22c887fdbd04d0fef3ce672857b19cd2fddd103280303a5afeab9a7652701a",
+  "source_hashes": {
+    "MountFeature.py": "35e7e22f04b3d271a89d0528eab0e2589d4af8b94adf67447b064c9cddc0b4c7",
+    "MountUnion.py": "171b7954b49d11992826dd64deee003522a25654ccba46c04f2e520a08ad6bab",
+    "AsymmetricMount.py": "d3fa652f9811d1f770beb25af0e6f2bac121409c6232f0cdee5e14dcb0685dc6",
+    "ClipPost.py": "f42faf85c0fdeae5f3e012997a90043445c101ceeccccd1970c7774e32af5ca7",
+    "LowerPad.py": "7bf14ba7030b17a706e3575419f89ce8557947290290d6c0e6daaeb70dc09e7d",
+    "RightLowerReturn.py": "d767362f3de5ae6ee0a763e9d419baca1e89b116084cad29db95c5457c3a8530",
+    "UpperMount.py": "378cfba4e4ca3629f8ba1b21bb4f3591ea7e982a453cc93f40c8b23c94d5a7d1",
+    "UpperPost.py": "3f9f486c5d2b9c9d6a4d8a9f1782be13b6745fbdc3cbdad9edd58a778cf830ad",
+    "UpperPad.py": "4a3c53d1d19dcf260fd59970d976e2c473be2640a5cccd66e16940fbd299924d",
+    "build_upper_pad_local.py": "2981549a777849fd0d4e200f11e84d7c50398d40cf05f3ec4cc55fa46545dc6f",
+    "assemble_upper_pad.py": "23818366a0101189f425eacadf41100778c87e33be78a8ec2fda8624f7589cd7",
+    "preview_upper_pad.py": "d4db9303fde70362a55ec83e41950a358d9d4e126a6750cdc8b665bf3ec61415",
+    "archive_upper_pad.py": "8409535c0221c5556ba9a00f726efd1f768c70754a0226adec0a62cf8f9e78d5",
+    "OpenUpperPad.FCMacro": "a1d3f053f36ba7bde68c21987940b715352317ee32d890a5bdbea26e5a1db0f9"
+  },
+  "local_validation": {
+    "passed": true,
+    "pad": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 12,
+      "volume": 52.23303999999983,
+      "bop": "passed"
+    },
+    "parameter_trial": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 12,
+      "volume": 56.27668999999984,
+      "bop": "passed"
+    },
+    "contact_volume": 3.3749999998898246,
+    "local": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 83,
+      "volume": 8251.14843237913,
+      "bop": "passed"
+    },
+    "reference_front_family_vertex_distance": 1.1368683772161603e-13,
+    "reference_probe": true,
+    "local_reload": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 83,
+      "volume": 8251.14843237913,
+      "bop": "passed"
+    },
+    "local_sha256": "e561d1bbad705aaf7957f1ed1b6da2312d9822d654283f5a51f347670ab0eb88",
+    "file": "B_pillar_stage5_upper_pad_local.FCStd",
+    "sha256": "e561d1bbad705aaf7957f1ed1b6da2312d9822d654283f5a51f347670ab0eb88"
+  },
+  "reference_sha256": "9e40f9d7a7d76bdfa60b36d3c8cde70897a0b60098b3a929ef30aa9fe588bb72",
+  "preview_sha256": "01b7a09aab3de081a5290649c6409fdfbf6066ca7d2922a92dfda8cbd604adce",
+  "scope": "Upper seat lower front pad added using simplified edge transitions and root bridge. Upper right return and other local structures/ribs pending."
+}

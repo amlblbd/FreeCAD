@@ -1,0 +1,20 @@
+import sys,json,hashlib
+from pathlib import Path
+import FreeCAD as App
+import FreeCADGui as Gui
+folder=Path(__file__).resolve().parent
+sys.path.insert(0,str(folder));import MountFeature,MountUnion,AsymmetricMount,ClipPost,LowerPad,RightLowerReturn,UpperMount
+proof=json.loads((folder/'validation_upper.json').read_text(encoding='utf-8'))
+assert proof['passed'],'No passed upper checkpoint'
+path=folder/proof['file']
+if hashlib.sha256(path.read_bytes()).hexdigest()!=proof['sha256']:
+    App.Console.PrintWarning('Document has been edited; checkpoint results apply to its original values.\n')
+doc=next((d for d in App.listDocuments().values() if d.FileName and Path(d.FileName).resolve()==path.resolve()),None)
+if doc is None:doc=App.openDocument(str(path))
+App.setActiveDocument(doc.Name)
+for obj in doc.Objects:
+    if obj.ViewObject:obj.ViewObject.Visibility=False
+doc.ShellWithFiveMounts.ViewObject.Visibility=True
+doc.ShellWithFiveMounts.ViewObject.ShapeColor=(.68,.79,.88)
+Gui.activeDocument().activeView().viewRear();Gui.activeDocument().activeView().fitAll()
+App.Console.PrintMessage('Stage 5: five seat bodies. UpperAsymmetricMount parameters control the new upper seat; its post and lower details are pending.\n')

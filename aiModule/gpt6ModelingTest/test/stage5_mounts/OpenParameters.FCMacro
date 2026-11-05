@@ -1,0 +1,23 @@
+import sys,json,hashlib
+from pathlib import Path
+import FreeCAD as App
+import FreeCADGui as Gui
+folder=Path(__file__).resolve().parent
+sys.path.insert(0,str(folder));import TopDetailsUnion
+import ObliqueRib,ObliqueTransition,VerticalRib,TopRib
+import MountFeature,MountUnion,AsymmetricMount,ClipPost,LowerPad,RightLowerReturn,UpperMount,UpperPost,UpperPad,UpperReturn,TransverseRib,SecondRib,ThirdRib,FourthRib,FifthRib,SixthRib,SeventhRib,EighthRib,NinthRib,TenthRib
+proof=json.loads((folder/'validation_parameter_entry.json').read_text(encoding='utf-8'))
+assert proof['passed'],'Parameter entry has not passed validation'
+path=folder/proof['file']
+if hashlib.sha256(path.read_bytes()).hexdigest()!=proof['sha256']:
+    App.Console.PrintWarning('Document has been edited; checkpoint results apply to its original values.\n')
+doc=next((d for d in App.listDocuments().values() if d.FileName and Path(d.FileName).resolve()==path.resolve()),None)
+if doc is None:doc=App.openDocument(str(path))
+App.setActiveDocument(doc.Name)
+for obj in doc.Objects:
+    if obj.ViewObject:obj.ViewObject.Visibility=False
+doc.ShellWithTopDetails.ViewObject.Visibility=True
+doc.ShellWithTopDetails.ViewObject.ShapeColor=(.68,.79,.88)
+Gui.activeDocument().activeView().viewRear();Gui.activeDocument().activeView().fitAll()
+Gui.activeDocument().setEdit(doc.Parameters.Name)
+App.Console.PrintMessage('Edit yellow cells in Parameters. See PARAMETER_ENTRY.md for limits.\n')

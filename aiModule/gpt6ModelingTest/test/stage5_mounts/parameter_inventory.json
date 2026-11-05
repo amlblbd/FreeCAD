@@ -1,0 +1,874 @@
+[
+  {
+    "name": "TypicalMount",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "DatumX": "134.31256 mm",
+      "DatumY": "-12.716769 mm",
+      "DatumZ": "411.338786 mm",
+      "Depth": "26.613871 mm",
+      "Draft": "10.0 deg",
+      "FrontHeight": "15.302251 mm",
+      "FrontWidth": "14.804502 mm",
+      "HoleHeight": "8.2 mm",
+      "HoleRadius": "4.6 mm",
+      "OuterRadius": "5.0 mm",
+      "RootOverlap": "0.8 mm",
+      "RootSlopeX": "-0.1664",
+      "RootSlopeZ": "0.0383",
+      "SlotMouthWidth": "8.76 mm",
+      "SlotNeckHeight": "3.45 mm",
+      "SlotNeckWidth": "5.4 mm",
+      "Wall": "2.5 mm"
+    }
+  },
+  {
+    "name": "ReferenceComparison",
+    "type": "App::DocumentObjectGroup",
+    "expressions": [],
+    "properties": {}
+  },
+  {
+    "name": "ReferenceMount",
+    "type": "Part::Feature",
+    "expressions": [],
+    "properties": {}
+  },
+  {
+    "name": "Stage4EngineeringShell",
+    "type": "Part::Feature",
+    "expressions": [],
+    "properties": {}
+  },
+  {
+    "name": "ShellWithTypicalMount",
+    "type": "Part::Fuse",
+    "expressions": [],
+    "properties": {}
+  },
+  {
+    "name": "MiddleMount",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "DatumX": "15.312560000002222 mm",
+      "DatumY": "-12.716769 mm",
+      "DatumZ": "301.23878599999995 mm",
+      "Depth": "26.365243868881013 mm",
+      "Draft": "10.0 deg",
+      "FrontHeight": "15.30225092205734 mm",
+      "FrontWidth": "14.80450184411413 mm",
+      "HoleHeight": "8.2 mm",
+      "HoleRadius": "4.6 mm",
+      "OuterRadius": "5.0 mm",
+      "RootOverlap": "0.9648986551044534 mm",
+      "RootSlopeX": "0.3649265280250294",
+      "RootSlopeZ": "-0.0825327607591222",
+      "SlotMouthWidth": "8.76 mm",
+      "SlotNeckHeight": "3.45 mm",
+      "SlotNeckWidth": "5.4 mm",
+      "Wall": "2.5 mm"
+    }
+  },
+  {
+    "name": "MiddleReference",
+    "type": "Part::Feature",
+    "expressions": [],
+    "properties": {}
+  },
+  {
+    "name": "ShellWithTwoMounts",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "LowerMount",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "DatumX": "-99.68744000000073 mm",
+      "DatumY": "-12.716769 mm",
+      "DatumZ": "48.33878600000003 mm",
+      "Depth": "35.1846765936218 mm",
+      "Draft": "10.0 deg",
+      "FrontHeight": "15.30225092205717 mm",
+      "FrontWidth": "14.804501844114128 mm",
+      "HoleHeight": "8.2 mm",
+      "HoleRadius": "4.6 mm",
+      "OuterRadius": "5.0 mm",
+      "RootOverlap": "1.050347134775432 mm",
+      "RootSlopeX": "0.1402859969340347",
+      "RootSlopeZ": "-0.2964161603353823",
+      "SlotMouthWidth": "8.76 mm",
+      "SlotNeckHeight": "3.45 mm",
+      "SlotNeckWidth": "5.4 mm",
+      "Wall": "2.5 mm"
+    }
+  },
+  {
+    "name": "LowerReference",
+    "type": "Part::Feature",
+    "expressions": [],
+    "properties": {}
+  },
+  {
+    "name": "ShellWithThreeMounts",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "AsymmetricMount",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "AuxSlotHeight": "5.0 mm",
+      "AuxSlotWidth": "4.681 mm",
+      "AuxSlotX": "-10.0 mm",
+      "AuxTaper": "1.6 mm",
+      "CrossAngle": "47.36 deg",
+      "CrossExit": "4.0 mm",
+      "CrossHeight": "20.716576 mm",
+      "CrossLength": "9.696 mm",
+      "CrossWidth": "2.35 mm",
+      "CrossX": "-7.968091 mm",
+      "DatumX": "134.31256 mm",
+      "DatumY": "-13.716769 mm",
+      "DatumZ": "50.638786 mm",
+      "Depth": "48.0 mm",
+      "Draft": "10.0 deg",
+      "HoleHeight": "9.2 mm",
+      "HoleRadius": "4.6 mm",
+      "LeftHeight": "25.225 mm",
+      "LeftWidth": "17.402251 mm",
+      "PeakHeight": "26.109897 mm",
+      "PeakX": "-7.5 mm",
+      "RightAuxStart": "5.319 mm",
+      "RightAuxTop": "6.65 mm",
+      "RightHeight": "15.822 mm",
+      "RightWidth": "7.402251 mm",
+      "RootOverlap": "1.0 mm",
+      "RootSlopeX": "0.0",
+      "RootSlopeZ": "0.0",
+      "SlotMouthWidth": "9.692 mm",
+      "SlotNeckHeight": "4.4 mm",
+      "SlotNeckWidth": "5.4 mm",
+      "Wall": "2.5 mm"
+    }
+  },
+  {
+    "name": "AsymmetricReference",
+    "type": "Part::Feature",
+    "expressions": [],
+    "properties": {}
+  },
+  {
+    "name": "ShellWithFourMounts",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "ForwardPost",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [
+      [
+        "Angle",
+        "AsymmetricMount.CrossAngle"
+      ],
+      [
+        "BaseSpan",
+        "AsymmetricMount.CrossLength"
+      ],
+      [
+        "BaseThickness",
+        "AsymmetricMount.CrossWidth"
+      ],
+      [
+        "DatumX",
+        "AsymmetricMount.DatumX + AsymmetricMount.CrossX"
+      ],
+      [
+        "DatumY",
+        "AsymmetricMount.DatumY"
+      ],
+      [
+        "DatumZ",
+        "AsymmetricMount.DatumZ + AsymmetricMount.CrossHeight"
+      ],
+      [
+        "RootEmbed",
+        "AsymmetricMount.Wall"
+      ]
+    ],
+    "properties": {
+      "Angle": "47.36 deg",
+      "ArmDraft": "1.0 deg",
+      "BaseSpan": "9.696 mm",
+      "BaseThickness": "2.35 mm",
+      "DatumX": "126.34446899999999 mm",
+      "DatumY": "-13.716769 mm",
+      "DatumZ": "71.355362 mm",
+      "Projection": "20.0 mm",
+      "RootAllowance": "0.1 mm",
+      "RootEmbed": "2.5 mm",
+      "ShoulderDistance": "12.0 mm",
+      "TipSpan": "5.0 mm",
+      "TipThickness": "2.0 mm",
+      "WallDraft": "0.5 deg"
+    }
+  },
+  {
+    "name": "ShellWithPost",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "LowerFrontPad",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [
+      [
+        "DatumX",
+        "AsymmetricMount.DatumX + OffsetX"
+      ],
+      [
+        "DatumY",
+        "AsymmetricMount.DatumY"
+      ],
+      [
+        "DatumZ",
+        "AsymmetricMount.DatumZ"
+      ]
+    ],
+    "properties": {
+      "DatumX": "124.81255999999999 mm",
+      "DatumY": "-13.716769 mm",
+      "DatumZ": "50.638786 mm",
+      "Embed": "2.5 mm",
+      "FrontInset": "0.8 mm",
+      "Height": "4.5 mm",
+      "OffsetX": "-9.5 mm",
+      "Projection": "1.5 mm",
+      "RootBridge": "0.8 mm",
+      "TopWidth": "1.45 mm",
+      "Width": "3.656 mm"
+    }
+  },
+  {
+    "name": "ShellWithPad",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "RightLowerReturn",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [
+      [
+        "DatumX",
+        "AsymmetricMount.DatumX"
+      ],
+      [
+        "DatumY",
+        "AsymmetricMount.DatumY"
+      ],
+      [
+        "DatumZ",
+        "AsymmetricMount.DatumZ"
+      ],
+      [
+        "Height",
+        "AsymmetricMount.AuxSlotHeight"
+      ],
+      [
+        "StartX",
+        "AsymmetricMount.RightAuxStart"
+      ],
+      [
+        "TopStartX",
+        "AsymmetricMount.RightAuxTop"
+      ]
+    ],
+    "properties": {
+      "BackDepth": "3.2 mm",
+      "DatumX": "134.31256 mm",
+      "DatumY": "-13.716769 mm",
+      "DatumZ": "50.638786 mm",
+      "FrontPlateDepth": "2.4 mm",
+      "Height": "5.0 mm",
+      "RootOverlap": "0.25 mm",
+      "StartX": "5.319 mm",
+      "TopStartX": "6.65 mm",
+      "WidthScale": "1.0"
+    }
+  },
+  {
+    "name": "ShellWithReturn",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "UpperAsymmetricMount",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "AuxSlotHeight": "5.0 mm",
+      "AuxSlotWidth": "4.681 mm",
+      "AuxSlotX": "-10.0 mm",
+      "AuxTaper": "1.6 mm",
+      "CrossAngle": "47.36 deg",
+      "CrossExit": "4.0 mm",
+      "CrossHeight": "20.716576 mm",
+      "CrossLength": "9.696 mm",
+      "CrossWidth": "2.35 mm",
+      "CrossX": "-7.968091 mm",
+      "DatumX": "61.31256 mm",
+      "DatumY": "-8.716769 mm",
+      "DatumZ": "524.938786 mm",
+      "Depth": "29.5 mm",
+      "Draft": "10.0 deg",
+      "HoleHeight": "9.2 mm",
+      "HoleRadius": "4.6 mm",
+      "LeftHeight": "25.225 mm",
+      "LeftWidth": "17.402251 mm",
+      "PeakHeight": "26.109897 mm",
+      "PeakX": "-7.5 mm",
+      "RightAuxStart": "5.319 mm",
+      "RightAuxTop": "6.65 mm",
+      "RightHeight": "15.822 mm",
+      "RightWidth": "7.402251 mm",
+      "RootOverlap": "1.0 mm",
+      "RootSlopeX": "0.105",
+      "RootSlopeZ": "0.055",
+      "SlotMouthWidth": "9.692 mm",
+      "SlotNeckHeight": "4.4 mm",
+      "SlotNeckWidth": "5.4 mm",
+      "Wall": "2.5 mm"
+    }
+  },
+  {
+    "name": "ShellWithFiveMounts",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "UpperForwardPost",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [
+      [
+        "Angle",
+        "UpperAsymmetricMount.CrossAngle"
+      ],
+      [
+        "BaseSpan",
+        "UpperAsymmetricMount.CrossLength"
+      ],
+      [
+        "BaseThickness",
+        "UpperAsymmetricMount.CrossWidth"
+      ],
+      [
+        "DatumX",
+        "UpperAsymmetricMount.DatumX + UpperAsymmetricMount.CrossX"
+      ],
+      [
+        "DatumY",
+        "UpperAsymmetricMount.DatumY"
+      ],
+      [
+        "DatumZ",
+        "UpperAsymmetricMount.DatumZ + UpperAsymmetricMount.CrossHeight"
+      ],
+      [
+        "RootEmbed",
+        "UpperAsymmetricMount.Wall"
+      ]
+    ],
+    "properties": {
+      "Angle": "47.36 deg",
+      "ArmDraft": "1.0 deg",
+      "BaseSpan": "9.696 mm",
+      "BaseThickness": "2.35 mm",
+      "DatumX": "53.344469 mm",
+      "DatumY": "-8.716769 mm",
+      "DatumZ": "545.6553620000001 mm",
+      "Projection": "20.0 mm",
+      "RootAllowance": "0.1 mm",
+      "RootEmbed": "2.5 mm",
+      "ShoulderDistance": "12.0 mm",
+      "TipSpan": "5.0 mm",
+      "TipThickness": "2.0 mm",
+      "WallDraft": "0.5 deg"
+    }
+  },
+  {
+    "name": "ShellWithUpperPost",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "UpperFrontPad",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [
+      [
+        "DatumX",
+        "UpperAsymmetricMount.DatumX + OffsetX"
+      ],
+      [
+        "DatumY",
+        "UpperAsymmetricMount.DatumY"
+      ],
+      [
+        "DatumZ",
+        "UpperAsymmetricMount.DatumZ"
+      ],
+      [
+        "Embed",
+        "UpperAsymmetricMount.Wall"
+      ]
+    ],
+    "properties": {
+      "DatumX": "51.81256 mm",
+      "DatumY": "-8.716769 mm",
+      "DatumZ": "524.938786 mm",
+      "Embed": "2.5 mm",
+      "FrontInset": "0.8 mm",
+      "Height": "4.5 mm",
+      "OffsetX": "-9.5 mm",
+      "Projection": "1.5 mm",
+      "RootBridge": "0.8 mm",
+      "TopWidth": "1.45 mm",
+      "Width": "3.656 mm"
+    }
+  },
+  {
+    "name": "ShellWithUpperPad",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "UpperRightReturn",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [
+      [
+        "DatumX",
+        "UpperAsymmetricMount.DatumX"
+      ],
+      [
+        "DatumY",
+        "UpperAsymmetricMount.DatumY"
+      ],
+      [
+        "DatumZ",
+        "UpperAsymmetricMount.DatumZ"
+      ],
+      [
+        "Height",
+        "UpperAsymmetricMount.AuxSlotHeight"
+      ],
+      [
+        "StartX",
+        "UpperAsymmetricMount.RightAuxStart"
+      ],
+      [
+        "TopStartX",
+        "UpperAsymmetricMount.RightAuxTop"
+      ]
+    ],
+    "properties": {
+      "BackDepth": "3.2 mm",
+      "DatumX": "61.31256 mm",
+      "DatumY": "-8.716769 mm",
+      "DatumZ": "524.938786 mm",
+      "FrontPlateDepth": "2.4 mm",
+      "Height": "5.0 mm",
+      "RootOverlap": "0.25 mm",
+      "StartX": "5.319 mm",
+      "TopStartX": "6.65 mm",
+      "WidthScale": "1.0"
+    }
+  },
+  {
+    "name": "ShellWithUpperReturn",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "TypicalTransverseRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "70.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "336.638786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithFirstRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "SecondTransverseRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "70.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "358.638786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithTwoRibs",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "ThirdTransverseRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "70.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "388.638786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithThreeRibs",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "FourthTransverseRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "70.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "442.638786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithFourRibs",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "FifthTransverseRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "70.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "472.638786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithFiveRibs",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "SixthTransverseRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "70.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "501.638786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithSixRibs",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "SeventhTransverseRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "70.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "566.638786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithSevenRibs",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "EighthTransverseRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "70.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "275.878517 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithEightRibs",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "NinthTransverseRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "70.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "145.638786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithNineRibs",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "TenthTransverseRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "70.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "116.061537 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithTenRibs",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "LowerObliqueRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "LowerObliqueTransition",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "EndOverlap": "0.4 mm"
+    }
+  },
+  {
+    "name": "ShellWithObliqueTransition",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "ShellWithObliqueRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "VerticalRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "-173.18744 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "0.0 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithVerticalRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "TopTransverseRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "70.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "591.638786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithTopRib",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "Tolerance": "0.001 mm"
+    }
+  },
+  {
+    "name": "LeftTopPlate1",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "20.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "588.438786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "LeftTopPlate2",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "20.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "591.638786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "LeftTopPlate3",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "20.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "593.438786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "RightTopPlate1",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "197.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "588.138786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "RightTopPlate2",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "197.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "591.638786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "RightTopPlate3",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {
+      "ConnectionAllowance": "0.35 mm",
+      "DatumX": "197.0 mm",
+      "DatumY": "0.0 mm",
+      "DatumZ": "593.138786 mm",
+      "Thickness": "1.0 mm"
+    }
+  },
+  {
+    "name": "ShellWithTopDetails",
+    "type": "PartDesign::FeaturePython",
+    "expressions": [],
+    "properties": {}
+  }
+]

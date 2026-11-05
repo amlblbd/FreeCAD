@@ -1,0 +1,21 @@
+import sys,json,hashlib
+from pathlib import Path
+import FreeCAD as App
+import FreeCADGui as Gui
+folder=Path(__file__).resolve().parent
+sys.path.insert(0,str(folder));import MountFeature
+path=folder/'B_pillar_stage5_first_mount.FCStd'
+proof=json.loads((folder/'validation.json').read_text(encoding='utf-8'))
+if not proof['assembly']['passed']:raise RuntimeError('No passed assembly checkpoint.')
+if hashlib.sha256(path.read_bytes()).hexdigest()!=proof['assembly']['sha256']:
+    App.Console.PrintWarning('Document has been edited since validation; checkpoint results apply to the original parameter values.\n')
+doc=next((d for d in App.listDocuments().values() if d.FileName and Path(d.FileName).resolve()==path.resolve()),None)
+if doc is None:doc=App.openDocument(str(path))
+App.setActiveDocument(doc.Name)
+for o in doc.Objects:
+    if o.ViewObject:o.ViewObject.Visibility=False
+doc.ShellWithTypicalMount.ViewObject.Visibility=True
+doc.ShellWithTypicalMount.ViewObject.ShapeColor=(.68,.79,.88)
+Gui.activeDocument().activeView().viewRear()
+Gui.activeDocument().activeView().fitAll()
+App.Console.PrintMessage('Stage 5: one parametric mounting seat integrated. Edit TypicalMount properties; recompute updates ShellWithTypicalMount. Other mounts/ribs remain pending.\n')

@@ -1,0 +1,199 @@
+{
+  "file": "B_pillar_stage5_top_details.FCStd",
+  "sha256": "8c58a2ead51226b0dda1ff81ff3ce229eacc9b20b441fdc9704d527c8837280a",
+  "holes": [
+    {
+      "name": "TypicalMount",
+      "model_center": [
+        134.31256,
+        419.538786
+      ],
+      "model_radius": 4.6,
+      "reference_candidates": []
+    },
+    {
+      "name": "MiddleMount",
+      "model_center": [
+        15.312560000002222,
+        309.43878599999994
+      ],
+      "model_radius": 4.6,
+      "reference_candidates": []
+    },
+    {
+      "name": "LowerMount",
+      "model_center": [
+        -99.68744000000073,
+        56.53878600000003
+      ],
+      "model_radius": 4.6,
+      "reference_candidates": []
+    },
+    {
+      "name": "AsymmetricMount",
+      "model_center": [
+        134.31256,
+        59.838786
+      ],
+      "model_radius": 4.6,
+      "reference_candidates": []
+    },
+    {
+      "name": "UpperAsymmetricMount",
+      "model_center": [
+        61.31256,
+        534.1387860000001
+      ],
+      "model_radius": 4.6,
+      "reference_candidates": []
+    }
+  ],
+  "zones": [
+    {
+      "z_band": [
+        0,
+        100
+      ],
+      "probes": [
+        {
+          "point": [
+            111.5248377429166,
+            6.656461609492632,
+            63.275994058148086
+          ],
+          "reference_face_area": 913.318187422024,
+          "in_model": true
+        },
+        {
+          "point": [
+            137.46057087789117,
+            4.847282075404743,
+            75.33949543074637
+          ],
+          "reference_face_area": 595.6630612262828,
+          "in_model": true
+        }
+      ]
+    },
+    {
+      "z_band": [
+        100,
+        200
+      ],
+      "probes": []
+    },
+    {
+      "z_band": [
+        200,
+        300
+      ],
+      "probes": []
+    },
+    {
+      "z_band": [
+        300,
+        400
+      ],
+      "probes": [
+        {
+          "point": [
+            27.558782762214822,
+            4.58546536891101,
+            308.97297027314505
+          ],
+          "reference_face_area": 449.4769804184389,
+          "in_model": false
+        },
+        {
+          "point": [
+            15.943061712895087,
+            2.579082817619288,
+            321.0312293847992
+          ],
+          "reference_face_area": 339.05944211442556,
+          "in_model": true
+        }
+      ]
+    },
+    {
+      "z_band": [
+        400,
+        500
+      ],
+      "probes": [
+        {
+          "point": [
+            122.26054555650468,
+            3.484055261741624,
+            419.03567784535585
+          ],
+          "reference_face_area": 413.33883681544285,
+          "in_model": true
+        },
+        {
+          "point": [
+            134.06537587290654,
+            3.2593186178043614,
+            431.2511733096155
+          ],
+          "reference_face_area": 364.42943178904454,
+          "in_model": true
+        }
+      ]
+    },
+    {
+      "z_band": [
+        500,
+        580
+      ],
+      "probes": [
+        {
+          "point": [
+            39.56078172668073,
+            5.781331328228199,
+            537.4267543786466
+          ],
+          "reference_face_area": 604.5689776579447,
+          "in_model": true
+        },
+        {
+          "point": [
+            64.36690789080407,
+            8.230431931021435,
+            549.3523753615516
+          ],
+          "reference_face_area": 532.1447151671578,
+          "in_model": true
+        }
+      ]
+    },
+    {
+      "z_band": [
+        580,
+        610
+      ],
+      "probes": [
+        {
+          "point": [
+            106.25595182175425,
+            24.71424526896078,
+            592.338786
+          ],
+          "reference_face_area": 512.5757510560105,
+          "in_model": true
+        },
+        {
+          "point": [
+            192.47590080510668,
+            9.994155048471157,
+            592.338786
+          ],
+          "reference_face_area": 335.52258631413116,
+          "in_model": true
+        }
+      ]
+    }
+  ],
+  "completed": true,
+  "scope": "Sparse interior material sampling and cylindrical keyhole comparison; not exhaustive geometry acceptance"
+}

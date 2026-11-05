@@ -1,0 +1,78 @@
+{
+  "files": [
+    {
+      "path": "B_pillar_parametric/B_pillar_parameter_entry.FCStd",
+      "size": 170788092,
+      "sha256": "7d21f99fb7288e20267814d61eabf28a725b08318adfa6684bcb217d31bd3b1c",
+      "parts": [
+        {
+          "path": "B_pillar_parameter_entry.FCStd/0000.part",
+          "size": 33554432,
+          "sha256": "e30b4cedb03728c96a7840129c8503e3ec805d06cdd34a10e55b3eddd665335a"
+        },
+        {
+          "path": "B_pillar_parameter_entry.FCStd/0001.part",
+          "size": 33554432,
+          "sha256": "f7decbe854bb8f6df37fce1f3fce286da657e97f49435663655b2ce0eafaedfc"
+        },
+        {
+          "path": "B_pillar_parameter_entry.FCStd/0002.part",
+          "size": 33554432,
+          "sha256": "020e5faefd2ece66413b6840d199a9f1592a41c9fd2cd00611f26542424fd915"
+        },
+        {
+          "path": "B_pillar_parameter_entry.FCStd/0003.part",
+          "size": 33554432,
+          "sha256": "d295fba076a067761ec6033c7b7eff030a4dc77e9e3e6b2958043e3d306e00ad"
+        },
+        {
+          "path": "B_pillar_parameter_entry.FCStd/0004.part",
+          "size": 33554432,
+          "sha256": "509cfef70bc2fd9ab462482b32ff65bb86a9d1ea349a071327ce21dc3217086e"
+        },
+        {
+          "path": "B_pillar_parameter_entry.FCStd/0005.part",
+          "size": 3015932,
+          "sha256": "a539283cec1542e9eb62f0b39c8a43ba50c33cc412c135a2c7339cb499237888"
+        }
+      ]
+    },
+    {
+      "path": "B_pillar_parametric_2026-11-05.zip",
+      "size": 170032082,
+      "sha256": "9600271f54703c802141f363b709d24f6e4d91a20df77f8a8acea826a0399687",
+      "parts": [
+        {
+          "path": "B_pillar_parametric_2026-11-05.zip/0000.part",
+          "size": 33554432,
+          "sha256": "f6d437097bdf10c937d3458d06cdcc610f694b4410c2bd93d96715c93f3ecf31"
+        },
+        {
+          "path": "B_pillar_parametric_2026-11-05.zip/0001.part",
+          "size": 33554432,
+          "sha256": "0166230efbbd227f935ab9ccb6c38a3a07cff39ae016634c66e2039559b3eda5"
+        },
+        {
+          "path": "B_pillar_parametric_2026-11-05.zip/0002.part",
+          "size": 33554432,
+          "sha256": "d5bcc9eb1b8516945fea5bada9085dfd21ee52ada2b946ea1a2798bb8ba068f4"
+        },
+        {
+          "path": "B_pillar_parametric_2026-11-05.zip/0003.part",
+          "size": 33554432,
+          "sha256": "895b3cde913b412f02b09a0003c3dc607df0f700a546c77b6b6b147b7d3aaa3e"
+        },
+        {
+          "path": "B_pillar_parametric_2026-11-05.zip/0004.part",
+          "size": 33554432,
+          "sha256": "1cd07fa96c2362a841ecd2dc2f9459e43a095b9c04469110ab6d20b41c9e2ba1"
+        },
+        {
+          "path": "B_pillar_parametric_2026-11-05.zip/0005.part",
+          "size": 2259922,
+          "sha256": "d7ce98dd0021986869f5c265ced319e80695fa6bce24d31b58b7fcb02fcd09bf"
+        }
+      ]
+    }
+  ]
+}

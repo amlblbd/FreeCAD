@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "source": "B_pillar_parameter_entry.FCStd",
+  "source_sha256": "7d21f99fb7288e20267814d61eabf28a725b08318adfa6684bcb217d31bd3b1c",
+  "mode": "Three cumulative edits, full assembly check after each; final saved/reopened",
+  "steps": [
+    {
+      "edit": "UpperAsymmetricMount_HoleDiameter",
+      "before": 9.2,
+      "after": 9.4,
+      "radial_material_removed": true,
+      "assembly": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 2445,
+        "keyholes": true,
+        "post_roots": true
+      }
+    },
+    {
+      "edit": "TopTransverseRib_Thickness",
+      "before": 1,
+      "after": 1.2,
+      "volume_ratio": 1.2000000000000153,
+      "shell_contact": 87.41283904969674,
+      "assembly": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 2445,
+        "keyholes": true,
+        "post_roots": true
+      }
+    },
+    {
+      "edit": "UpperAsymmetricMount_DatumZ",
+      "before": 524.938786,
+      "after": 525.138786,
+      "followers": [
+        "UpperAsymmetricMount",
+        "UpperForwardPost",
+        "UpperFrontPad",
+        "UpperRightReturn"
+      ],
+      "shell_contact": 412.5033513229425,
+      "assembly": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 2443,
+        "keyholes": true,
+        "post_roots": true
+      }
+    }
+  ],
+  "reload": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 2443,
+    "keyholes": true,
+    "post_roots": true
+  },
+  "file": "B_pillar_parameter_trial.FCStd",
+  "sha256": "00e5f2966c98c4ee123936c1f75071afe7398f883a20f6cb5761bb70409cff6d"
+}

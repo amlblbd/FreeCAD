@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "pad": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 12,
+    "volume": 52.23303999999982,
+    "bop": "passed"
+  },
+  "parameter_trial": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 12,
+    "volume": 56.276689999999824,
+    "bop": "passed"
+  },
+  "contact_volume": 3.3749999998898077,
+  "local": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 100,
+    "volume": 10174.418633941925,
+    "bop": "passed"
+  },
+  "reference_probe": true,
+  "local_reload": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 100,
+    "volume": 10174.418633941925,
+    "bop": "passed"
+  },
+  "local_sha256": "8df621cd9e374456658af797114cd82a82368e51d017cd3377f9f58a01ea11c0",
+  "input_sha256": "7985ad6a084540131f7fd57f4e61ec092f074696d5762b9dc0170f37e1151524",
+  "assembly": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 1075,
+    "volume": 502739.3683430379,
+    "bop": "passed"
+  },
+  "reload": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 1075,
+    "volume": 502739.3683430379,
+    "bop": "passed"
+  },
+  "keyhole_clear": true,
+  "file": "B_pillar_stage5_lower_pad.FCStd",
+  "sha256": "baa8c4ba5470f9662fb2431ec53d35adfddba13662cf5714f602a0c80edaf42c",
+  "source_hashes": {
+    "MountFeature.py": "35e7e22f04b3d271a89d0528eab0e2589d4af8b94adf67447b064c9cddc0b4c7",
+    "MountUnion.py": "171b7954b49d11992826dd64deee003522a25654ccba46c04f2e520a08ad6bab",
+    "AsymmetricMount.py": "d3fa652f9811d1f770beb25af0e6f2bac121409c6232f0cdee5e14dcb0685dc6",
+    "ClipPost.py": "f42faf85c0fdeae5f3e012997a90043445c101ceeccccd1970c7774e32af5ca7",
+    "LowerPad.py": "7bf14ba7030b17a706e3575419f89ce8557947290290d6c0e6daaeb70dc09e7d",
+    "build_pad.py": "c999372697cd6e988a6acf296fe97b38e4b01a74c2dd90fd430850f61a16ca43",
+    "preview_pad.py": "dc7150c7c78af7ba1e0f89eb640dc623ad74c4511315553280e3e31fa138333d",
+    "archive_pad.py": "e9409de0edea9ad45e2c66108704723df3358d93aeb76b55dffb5017b0d90162",
+    "OpenLowerPad.FCMacro": "2a0f842a6fa130b02dd6a7612536ca9e46a4bbd951616c71db396203a01aa42a"
+  },
+  "reference_sha256": "9e40f9d7a7d76bdfa60b36d3c8cde70897a0b60098b3a929ef30aa9fe588bb72",
+  "preview_sha256": "328128110689039a7a8debf2ea6e01a5be3c089147e64cac04904be3806d6a9e",
+  "scope": "Four seat bodies, forward cruciform post, and left lower front pad. Small rounds approximated by ruled faces; hidden root bridge repairs prior auxiliary-slot simplification. Other details pending."
+}

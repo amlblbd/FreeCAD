@@ -1,0 +1,21 @@
+import sys,json,hashlib
+from pathlib import Path
+import FreeCAD as App
+import FreeCADGui as Gui
+folder=Path(__file__).resolve().parent
+sys.path.insert(0,str(folder.parent))
+import BPillarSurface
+path=folder/'B_pillar_stage4_engineering.FCStd'
+proof=json.loads((folder/'validation/engineering_checkpoint.json').read_text(encoding='utf-8'))
+if not proof.get('passed') or hashlib.sha256(path.read_bytes()).hexdigest()!=proof['sha256']:
+    raise RuntimeError('Engineering document does not match its verification record.')
+doc=next((d for d in App.listDocuments().values() if d.FileName and Path(d.FileName).resolve()==path.resolve()),None)
+if doc is None:doc=App.openDocument(str(path))
+App.setActiveDocument(doc.Name)
+for obj in doc.Objects:
+    if obj.ViewObject:obj.ViewObject.Visibility=False
+doc.TransitionRepairedBody.ViewObject.Visibility=True
+doc.TransitionRepairedBody.ViewObject.ShapeColor=(0.68,0.79,0.88)
+Gui.activeDocument().activeView().viewAxonometric()
+Gui.activeDocument().activeView().fitAll()
+App.Console.PrintMessage('Engineering baseline: known root-fit deviations accepted. New local ear repairs remain separate and hidden. See ENGINEERING_DELIVERY.md.\n')

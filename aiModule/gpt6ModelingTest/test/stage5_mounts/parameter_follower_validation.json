@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "followers": [
+    {
+      "name": "UpperAsymmetricMount",
+      "z_min_delta": 0.1999999999999318,
+      "z_max_delta": 0.1999999999999318
+    },
+    {
+      "name": "UpperForwardPost",
+      "z_min_delta": 0.1999999999999318,
+      "z_max_delta": 0.1999999999999318
+    },
+    {
+      "name": "UpperFrontPad",
+      "z_min_delta": 0.1999999999999318,
+      "z_max_delta": 0.1999999999999318
+    },
+    {
+      "name": "UpperRightReturn",
+      "z_min_delta": 0.1999999999999318,
+      "z_max_delta": 0.1999999999999318
+    }
+  ],
+  "trial_sha256": "00e5f2966c98c4ee123936c1f75071afe7398f883a20f6cb5761bb70409cff6d"
+}

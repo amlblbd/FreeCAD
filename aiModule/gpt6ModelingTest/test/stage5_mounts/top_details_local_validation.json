@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "features": [
+    {
+      "name": "LeftTopPlate1",
+      "z": 588.438786,
+      "volume": 104.44107966664757
+    },
+    {
+      "name": "LeftTopPlate2",
+      "z": 591.638786,
+      "volume": 32.021576571199546
+    },
+    {
+      "name": "LeftTopPlate3",
+      "z": 593.438786,
+      "volume": 90.26683834333642
+    },
+    {
+      "name": "RightTopPlate1",
+      "z": 588.138786,
+      "volume": 80.53316463321565
+    },
+    {
+      "name": "RightTopPlate2",
+      "z": 591.638786,
+      "volume": 35.74092014650295
+    },
+    {
+      "name": "RightTopPlate3",
+      "z": 593.138786,
+      "volume": 87.92201459168005
+    }
+  ],
+  "file": "B_pillar_stage5_top_details_local.FCStd",
+  "scope": "Six separate local plates; connections and assembly pending"
+}

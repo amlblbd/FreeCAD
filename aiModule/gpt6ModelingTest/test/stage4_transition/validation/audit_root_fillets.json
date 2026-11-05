@@ -1,0 +1,93 @@
+{
+  "candidate_sha256": "80d99f3295ed984e2262df5207f0bcbd64c6c5ebec98a706d8903c30aaa53ea0",
+  "script_sha256": "efe50f9791d30311e361f72db8316c233da3222b082d6a690b7be8c846465135",
+  "witnesses": [
+    {
+      "point": [
+        207.0,
+        -20.0,
+        46.0
+      ],
+      "reference_inside": true,
+      "candidate_inside": false,
+      "reference_boundary_distance": 1.0972139999999797,
+      "candidate_distance": 0.5197032094668265
+    },
+    {
+      "point": [
+        206.0,
+        -20.0,
+        46.0
+      ],
+      "reference_inside": true,
+      "candidate_inside": false,
+      "reference_boundary_distance": 0.8441831862411927,
+      "candidate_distance": 1.5
+    },
+    {
+      "point": [
+        207.0,
+        -10.0,
+        46.0
+      ],
+      "reference_inside": true,
+      "candidate_inside": true
+    },
+    {
+      "point": [
+        222.0,
+        -10.0,
+        46.0
+      ],
+      "reference_inside": true,
+      "candidate_inside": false,
+      "reference_boundary_distance": 1.02301668087371,
+      "candidate_distance": 0.5939210318946254
+    },
+    {
+      "point": [
+        -205.0,
+        -20.0,
+        44.0
+      ],
+      "reference_inside": true,
+      "candidate_inside": false,
+      "reference_boundary_distance": 0.9887742983463821,
+      "candidate_distance": 0.5473112663577976
+    },
+    {
+      "point": [
+        -204.0,
+        -20.0,
+        44.0
+      ],
+      "reference_inside": true,
+      "candidate_inside": false,
+      "reference_boundary_distance": 1.168089276036922,
+      "candidate_distance": 0.8999999999999986
+    },
+    {
+      "point": [
+        -205.0,
+        -10.0,
+        44.0
+      ],
+      "reference_inside": true,
+      "candidate_inside": false,
+      "reference_boundary_distance": 0.8835197184672613,
+      "candidate_distance": 0.19831629838420523
+    },
+    {
+      "point": [
+        -222.0,
+        -10.0,
+        44.0
+      ],
+      "reference_inside": true,
+      "candidate_inside": false,
+      "reference_boundary_distance": 0.7217632322744831,
+      "candidate_distance": 0.5913672839858058
+    }
+  ],
+  "passed": false
+}

@@ -1,0 +1,840 @@
+{
+  "sides": [
+    {
+      "side": "left",
+      "web": [
+        {
+          "point": [
+            -208.0,
+            0.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -208.0,
+            2.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -208.0,
+            4.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -208.0,
+            6.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -212.0,
+            0.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -212.0,
+            2.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -212.0,
+            4.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -212.0,
+            6.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -216.0,
+            0.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -216.0,
+            2.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -216.0,
+            4.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -216.0,
+            6.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -220.0,
+            0.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -220.0,
+            2.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -220.0,
+            4.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -220.0,
+            6.0,
+            43.5
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -208.0,
+            0.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -208.0,
+            2.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -208.0,
+            4.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -208.0,
+            6.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -212.0,
+            0.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -212.0,
+            2.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -212.0,
+            4.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -212.0,
+            6.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -216.0,
+            0.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -216.0,
+            2.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -216.0,
+            4.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -216.0,
+            6.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -220.0,
+            0.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -220.0,
+            2.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -220.0,
+            4.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -220.0,
+            6.0,
+            44.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            -208.0,
+            0.0,
+            44.84
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -208.0,
+            2.0,
+            44.84
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -208.0,
+            4.0,
+            44.84
+          ],
+          "inside": false,
+          "strict_anchor": false,
+          "candidate_distance": 0.018319750431022748,
+          "baseline_distance": 0.018319750431022748,
+          "baseline_inside": false,
+          "retained_stage3_fit": true
+        },
+        {
+          "point": [
+            -212.0,
+            0.0,
+            44.84
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -212.0,
+            2.0,
+            44.84
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -212.0,
+            4.0,
+            44.84
+          ],
+          "inside": false,
+          "strict_anchor": false,
+          "candidate_distance": 0.024409070727528473,
+          "baseline_distance": 0.024409070727528473,
+          "baseline_inside": false,
+          "retained_stage3_fit": true
+        },
+        {
+          "point": [
+            -216.0,
+            0.0,
+            44.84
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -216.0,
+            2.0,
+            44.84
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -216.0,
+            4.0,
+            44.84
+          ],
+          "inside": false,
+          "strict_anchor": false,
+          "candidate_distance": 0.028112612336170004,
+          "baseline_distance": 0.028112612336170004,
+          "baseline_inside": false,
+          "retained_stage3_fit": true
+        },
+        {
+          "point": [
+            -220.0,
+            0.0,
+            44.84
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            -220.0,
+            2.0,
+            44.84
+          ],
+          "inside": true,
+          "strict_anchor": false
+        }
+      ],
+      "loops": [
+        {
+          "z": 44.0,
+          "wires": [
+            {
+              "closed": true,
+              "edges": 20,
+              "length": 256.26837047101077
+            },
+            {
+              "closed": true,
+              "edges": 6,
+              "length": 30.000000000000057
+            }
+          ],
+          "edge_count": 26,
+          "max_endpoint_join": 0.0,
+          "endpoint_tolerance": 1e-05,
+          "all_edges_accounted": true
+        },
+        {
+          "z": 44.84,
+          "wires": [
+            {
+              "closed": true,
+              "edges": 21,
+              "length": 187.44579464900377
+            },
+            {
+              "closed": true,
+              "edges": 6,
+              "length": 30.000000000442817
+            }
+          ],
+          "edge_count": 27,
+          "max_endpoint_join": 0.0,
+          "endpoint_tolerance": 1e-05,
+          "all_edges_accounted": true
+        }
+      ],
+      "hole_residual_volume": 0,
+      "passed": true
+    },
+    {
+      "side": "right",
+      "web": [
+        {
+          "point": [
+            208.0,
+            0.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            208.0,
+            2.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            208.0,
+            4.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            208.0,
+            6.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            212.0,
+            0.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            212.0,
+            2.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            212.0,
+            4.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            212.0,
+            6.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            216.0,
+            0.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            216.0,
+            2.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            216.0,
+            4.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            216.0,
+            6.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            220.0,
+            0.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            220.0,
+            2.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            220.0,
+            4.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            220.0,
+            6.0,
+            45.25
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            208.0,
+            0.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            208.0,
+            2.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            208.0,
+            4.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            208.0,
+            6.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            212.0,
+            0.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            212.0,
+            2.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            212.0,
+            4.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            212.0,
+            6.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            216.0,
+            0.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            216.0,
+            2.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            216.0,
+            4.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            216.0,
+            6.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            220.0,
+            0.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            220.0,
+            2.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            220.0,
+            4.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            220.0,
+            6.0,
+            46.0
+          ],
+          "inside": true,
+          "strict_anchor": true
+        },
+        {
+          "point": [
+            208.0,
+            0.0,
+            47.35
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            208.0,
+            2.0,
+            47.35
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            212.0,
+            0.0,
+            47.35
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            212.0,
+            2.0,
+            47.35
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            216.0,
+            0.0,
+            47.35
+          ],
+          "inside": true,
+          "strict_anchor": false
+        },
+        {
+          "point": [
+            220.0,
+            0.0,
+            47.35
+          ],
+          "inside": true,
+          "strict_anchor": false
+        }
+      ],
+      "loops": [
+        {
+          "z": 46.0,
+          "wires": [
+            {
+              "closed": true,
+              "edges": 18,
+              "length": 251.78528029085192
+            },
+            {
+              "closed": true,
+              "edges": 4,
+              "length": 30.00000000000012
+            }
+          ],
+          "edge_count": 22,
+          "max_endpoint_join": 0.0,
+          "endpoint_tolerance": 1e-05,
+          "all_edges_accounted": true
+        },
+        {
+          "z": 47.35,
+          "wires": [
+            {
+              "closed": true,
+              "edges": 22,
+              "length": 188.78929922437922
+            },
+            {
+              "closed": true,
+              "edges": 4,
+              "length": 30.00000000000012
+            }
+          ],
+          "edge_count": 26,
+          "max_endpoint_join": 0.0,
+          "endpoint_tolerance": 1e-05,
+          "all_edges_accounted": true
+        }
+      ],
+      "hole_residual_volume": 0,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

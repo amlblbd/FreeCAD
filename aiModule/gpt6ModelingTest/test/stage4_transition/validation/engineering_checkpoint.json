@@ -1,0 +1,227 @@
+{
+  "passed": true,
+  "scope": "Engineering working baseline; strict fit and new-ear integration deferred",
+  "source_sha256": "f5a345a11bbc8baf626c9d0f7febfe363d78a49d75659438f728f10a69e2cbe7",
+  "file": "B_pillar_stage4_engineering.FCStd",
+  "geometry": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 851,
+    "volume": 481593.13792430965,
+    "area": 401189.2280649318,
+    "bbox": [
+      -223.50589749118282,
+      -31.93398851627967,
+      0.0,
+      229.09570061,
+      32.978771210767135,
+      614.9115208938176
+    ],
+    "orientation": "Forward",
+    "bop": "passed"
+  },
+  "holes": {
+    "138": 0,
+    "134": 0
+  },
+  "locals": {
+    "Left": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 212,
+      "volume": 4180.064331279951,
+      "area": 4850.017795794824,
+      "bbox": [
+        -223.50436300432898,
+        -31.9448060342339,
+        39.99999999999997,
+        -139.09273590207454,
+        23.92410677388276,
+        62.656917542
+      ],
+      "orientation": "Forward",
+      "bop": "passed"
+    },
+    "Right": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 178,
+      "volume": 4212.068350791382,
+      "area": 4650.277189982225,
+      "bbox": [
+        142.0213914894557,
+        -31.988632969445668,
+        39.91260425060557,
+        223.99147969148157,
+        26.55538948693165,
+        57.76328710429971
+      ],
+      "orientation": "Forward",
+      "bop": "passed"
+    }
+  },
+  "sha256": "d61da73544f3a145889374201b56270f84b0c7a3c0350f371a389714551c216b",
+  "acceptance_basis": "User requested relaxed reference-fit acceptance and time-cost priority; engineering baseline only.",
+  "new_ear_integration_passed": false,
+  "strict_reference_fit_passed": false,
+  "hashes": {
+    "package_practical.py": "e0754ac1c4c0c7941f98c2cf4842268020a35d555f9a8fe75797d19f4e3af940",
+    "OpenEngineering.FCMacro": "e1aa65f4eafa0aba345572dd044655505d776f7ec8815361f026a988a5441713",
+    "PRACTICAL_ACCEPTANCE.md": "d6a4f2a32422eed1275a01374d163e6bb59f83f2628819214d8d78a9624b62e4",
+    "ENGINEERING_DELIVERY.md": "efa49e7553dc7cc5f17b691d4acbd05697c87581cc2b5f8d2345603891792bda",
+    "work/left_corner_join_fixed.brep": "f8219529a6fb51be1d778785fd6e6ddda1edaf1dfebcb29b3be7412b3c9cdc7e",
+    "work/right_seam_8_fixed.brep": "db2d5ebc54728e9e3141219c4a0daf4833880dac4727f3c9273fab20338a9fd3",
+    "B_pillar_stage4_engineering.step": "374eacbd2dcdf438e9825d064590bdc095d3c8e6919e21e2fa11a1a862246ddb"
+  },
+  "integrate_practical": {
+    "passed": false,
+    "policy": "Valid closed single solid, BOP and holes required; measured local reference deviations accepted and disclosed.",
+    "steps": [
+      {
+        "side": "left",
+        "input_sha256": "f8219529a6fb51be1d778785fd6e6ddda1edaf1dfebcb29b3be7412b3c9cdc7e"
+      }
+    ]
+  },
+  "integrate_practical_boxes": {
+    "passed": false,
+    "policy": "Valid closed single solid, BOP and holes required; measured local reference deviations accepted and disclosed.",
+    "steps": [
+      {
+        "side": "left",
+        "input_sha256": "f8219529a6fb51be1d778785fd6e6ddda1edaf1dfebcb29b3be7412b3c9cdc7e"
+      }
+    ]
+  },
+  "sew_practical": {
+    "passed": false,
+    "sides": [
+      {
+        "side": "left",
+        "remove": 54,
+        "internal": 20,
+        "insert": 188
+      },
+      {
+        "side": "right",
+        "remove": 54,
+        "internal": 20,
+        "insert": 154
+      }
+    ],
+    "sew": {
+      "code": 6,
+      "stdout": "free_edges=42 multiple_edges=0\n",
+      "stderr": ""
+    }
+  },
+  "close_practical_seams": {
+    "passed": false,
+    "groups": [
+      {
+        "edges": 9,
+        "closed": true,
+        "length": 27.886822613274514,
+        "area": 0.008162993322722228,
+        "valid": false,
+        "surface": "Plane"
+      },
+      {
+        "edges": 8,
+        "closed": false,
+        "length": 32.00419208725293,
+        "area": 0.009533212359527976,
+        "valid": false,
+        "surface": "Plane"
+      },
+      {
+        "edges": 6,
+        "closed": true,
+        "length": 19.371793573267627,
+        "area": 0.036658771006294444,
+        "valid": false,
+        "surface": "Plane"
+      },
+      {
+        "edges": 3,
+        "closed": true,
+        "length": 28.08629849607994,
+        "area": 0.008818469815655927,
+        "valid": false,
+        "surface": "Plane"
+      },
+      {
+        "edges": 3,
+        "closed": true,
+        "length": 5.090411771443552,
+        "area": 0.11327966574663355,
+        "valid": false,
+        "surface": "Plane"
+      },
+      {
+        "edges": 3,
+        "closed": true,
+        "length": 24.06469188648841,
+        "area": 0.007145763067266664,
+        "valid": false,
+        "surface": "Plane"
+      },
+      {
+        "edges": 3,
+        "closed": true,
+        "length": 5.132352644196425,
+        "area": 0.16350943582084942,
+        "valid": true,
+        "surface": "Plane"
+      },
+      {
+        "edges": 7,
+        "closed": true,
+        "length": 28.49865157027766,
+        "area": 0.007873839062462818,
+        "valid": false,
+        "surface": "Plane"
+      },
+      {
+        "edges": 1,
+        "closed": true,
+        "length": 0.003333649836970487,
+        "area": 0.0,
+        "valid": false,
+        "surface": "Plane"
+      },
+      {
+        "edges": 1,
+        "closed": true,
+        "length": 0.0003384594356231446,
+        "area": 0.0,
+        "valid": false,
+        "surface": "Plane"
+      },
+      {
+        "edges": 1,
+        "closed": true,
+        "length": 0.0006097377786993263,
+        "area": 0.0,
+        "valid": true,
+        "surface": "Plane"
+      },
+      {
+        "edges": 1,
+        "closed": true,
+        "length": 0.0024684645452985876,
+        "area": 0.0,
+        "valid": false,
+        "surface": "Plane"
+      }
+    ],
+    "sew": {
+      "code": 6,
+      "stdout": "free_edges=39 multiple_edges=0\n",
+      "stderr": ""
+    }
+  }
+}

@@ -1,0 +1,29 @@
+import sys,json,hashlib
+from pathlib import Path
+import FreeCAD as App
+import FreeCADGui as Gui
+folder=Path(__file__).resolve().parent
+sys.path.insert(0,str(folder.parent))
+import BPillarSurface
+path=folder/'B_pillar_stage4_transition.FCStd'
+manifest=folder/'validation/rebuild_manifest.json'
+if not manifest.is_file():raise RuntimeError('No accepted rebuild manifest. Run rebuild.py and export the validation report first.')
+proof=json.loads(manifest.read_text(encoding='utf-8'))
+if proof.get('status')!='passed' or hashlib.sha256(path.read_bytes()).hexdigest()!=proof.get('output_sha256'):
+    raise RuntimeError('This file does not match the validated build. See validation/rebuild_manifest.json.')
+doc=next((d for d in App.listDocuments().values() if d.FileName and Path(d.FileName).resolve()==path.resolve()),None)
+if doc is None:doc=App.openDocument(str(path))
+App.setActiveDocument(doc.Name)
+for obj in doc.Objects:
+    if obj.ViewObject:obj.ViewObject.Visibility=False
+obj=doc.TransitionRepairedBody
+review_path=folder/'validation/review_status.json'
+review=json.loads(review_path.read_text(encoding='utf-8')) if review_path.is_file() else {}
+if review.get('status')!='passed':
+    obj.Label='Topology candidate - root fillets pending'
+    App.Console.PrintWarning('Stage 4 is NOT finally accepted: root-fillet reference fit remains incomplete. See RESULT.md.\n')
+obj.ViewObject.ShapeColor=(0.68,0.79,0.88)
+obj.ViewObject.Visibility=True
+Gui.activeDocument().activeView().viewAxonometric()
+Gui.activeDocument().activeView().fitAll()
+App.Console.PrintMessage('Nominal 2.5 mm geometry candidate. Closure/BOP checks passed; see RESULT.md for current reference-fit status. Section/thickness parameter linkage is not enabled.\n')

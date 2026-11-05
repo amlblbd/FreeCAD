@@ -1,0 +1,269 @@
+{
+  "passed": true,
+  "input_sha256": "74f9828d2464181f18b72e37028c0f9b1f3cab51b0e3912325cf7fb542f630f6",
+  "local_sha256": "5049d3e8e6fbd57f414f6737113ea991757c74576f0270e6ce6c4dafbae537fd",
+  "assembly": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 2115,
+    "bop": "passed"
+  },
+  "reload": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 2115,
+    "bop": "passed"
+  },
+  "keyholes": {
+    "TypicalMount": true,
+    "MiddleMount": true,
+    "LowerMount": true,
+    "AsymmetricMount": true,
+    "UpperAsymmetricMount": true
+  },
+  "post_roots": {
+    "ForwardPost": true,
+    "UpperForwardPost": true
+  },
+  "file": "B_pillar_stage5_ten_ribs.FCStd",
+  "sha256": "67ae2524b91a546746adf8aeef8ee3cbb049dde5347c7337337716c46c4b1c44",
+  "source_hashes": {
+    "MountFeature.py": "35e7e22f04b3d271a89d0528eab0e2589d4af8b94adf67447b064c9cddc0b4c7",
+    "MountUnion.py": "171b7954b49d11992826dd64deee003522a25654ccba46c04f2e520a08ad6bab",
+    "AsymmetricMount.py": "d3fa652f9811d1f770beb25af0e6f2bac121409c6232f0cdee5e14dcb0685dc6",
+    "ClipPost.py": "f42faf85c0fdeae5f3e012997a90043445c101ceeccccd1970c7774e32af5ca7",
+    "LowerPad.py": "7bf14ba7030b17a706e3575419f89ce8557947290290d6c0e6daaeb70dc09e7d",
+    "RightLowerReturn.py": "d767362f3de5ae6ee0a763e9d419baca1e89b116084cad29db95c5457c3a8530",
+    "UpperMount.py": "378cfba4e4ca3629f8ba1b21bb4f3591ea7e982a453cc93f40c8b23c94d5a7d1",
+    "UpperPost.py": "3f9f486c5d2b9c9d6a4d8a9f1782be13b6745fbdc3cbdad9edd58a778cf830ad",
+    "UpperPad.py": "4a3c53d1d19dcf260fd59970d976e2c473be2640a5cccd66e16940fbd299924d",
+    "UpperReturn.py": "3829c354523cf310a100e778ff16a5b4e9450d5e1e0f631a18504ee82eddb32e",
+    "TransverseRib.py": "a61c7f5de9bbd64b86489737a25c6ae009174db5ad9f6127e0018ff0d89c24b4",
+    "SecondRib.py": "edb609a6420d5a2ec181ac43ff4bcbe2b128fc122de2b034061743f19c9a76cd",
+    "ThirdRib.py": "abf3b110a09627c0463794d13c2c11f41a70b32ecba9b4108ef3daaeb2cfefdc",
+    "FourthRib.py": "4f70e646a62c63f36cda89294fd8de487c0492c742093c2f35df58f19c827c71",
+    "FifthRib.py": "e7f26c3b8c0bc36ad3b4099bacf2cdda6953e40101be2174c50c60a218a10c16",
+    "SixthRib.py": "4a4ee55715fb13e216acd69b21b51f879918f29ce805f9c15ac71cdf738fbee7",
+    "SeventhRib.py": "a03c8b9360cfe490f42db6de471264f22ac2dca779ac529689ab4e8d27ed3da6",
+    "EighthRib.py": "1533a51355eaa99535a5d62ea1303dbffde75a1f46e42c4615e7ac258646505a",
+    "NinthRib.py": "8853c32342a547b55b46f30a4b5744d82eb901ac3f41d95dbbc55f56b967faef",
+    "TenthRib.py": "0ca69a0ac02f2dec20e3f42f7717d6c889fb25aba57a9bc0d2f054b481e897d9",
+    "inspect_tenth_rib.py": "75fb45c18719fcc2139215c686f19d1bae8d156c17286dd888f176f1f021d08e",
+    "prepare_tenth_rib.py": "985a2f7dc93ff74672220d942da1e467840379f889d74d6129cf2ed082fbef7c",
+    "build_tenth_rib_local.py": "7906b6c1965b1d1cac6b04c23d5216d3120508f67ecec4c614a621c076910e48",
+    "check_tenth_rib_connection.py": "00cbe7514eb7da031108d16e63629a64cae5f3a8b32a4cd0e3bf65dd8857e0f4",
+    "assemble_tenth_rib.py": "9724980360ab219a4573cf1f738880cfb14f598e80e35ca72be6290e4f103f86",
+    "preview_tenth_rib.py": "cc4038ced33f62bd27de8ce3e8edad65672cded80110c562aeb614e0c9ca781d",
+    "archive_tenth_rib.py": "cfca5d6edebcaf0725632143f72c2b002f3b4ed7f02c71e3dabba0cb5de8fa6c",
+    "OpenTenRibs.FCMacro": "c1b2bde2605ce47de06637e58ab3a014920908ceb258d12130946f67e2ce80b5"
+  },
+  "local_validation": {
+    "passed": true,
+    "rib": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 178,
+      "volume": 1338.8175972342328,
+      "bop": "passed"
+    },
+    "thickness_trial": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 178,
+      "volume": 1606.581116681081,
+      "bop": "passed"
+    },
+    "contact_volume": 71.60613171116891,
+    "local_union": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 103,
+      "volume": 5423.371911370882,
+      "bop": "passed"
+    },
+    "reload": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 103,
+      "volume": 5423.371911370882,
+      "bop": "passed"
+    },
+    "file": "B_pillar_stage5_tenth_rib_local.FCStd",
+    "sha256": "5049d3e8e6fbd57f414f6737113ea991757c74576f0270e6ce6c4dafbae537fd"
+  },
+  "connection_validation": {
+    "passed": true,
+    "stations": [
+      {
+        "x": -55,
+        "overlap_length": 0.47484334057204336
+      },
+      {
+        "x": -30,
+        "overlap_length": 0.3835518047617299
+      },
+      {
+        "x": 0,
+        "overlap_length": 0.3757037547752162
+      },
+      {
+        "x": 30,
+        "overlap_length": 0.373594116229377
+      },
+      {
+        "x": 60,
+        "overlap_length": 0.3742300476146099
+      },
+      {
+        "x": 90,
+        "overlap_length": 0.3768833246360188
+      },
+      {
+        "x": 120,
+        "overlap_length": 0.3777809177784306
+      },
+      {
+        "x": 150,
+        "overlap_length": 0.5675355874789219
+      }
+    ],
+    "new_material": true
+  },
+  "classification": [
+    {
+      "area": 288.5902501098276,
+      "center": [
+        -89.59313068414235,
+        -2.988374733281603,
+        131.1632698702551
+      ],
+      "normal": [
+        -0.5857731533774508,
+        0.0,
+        -0.8104750537692308
+      ],
+      "wires": 1,
+      "bounds": [
+        [
+          -99.79346112470989,
+          -70.27175021769995
+        ],
+        [
+          -26.38936652375105,
+          12.66661634846605
+        ],
+        [
+          117.19868711006504,
+          138.53558778744699
+        ]
+      ]
+    },
+    {
+      "area": 288.4368914632274,
+      "center": [
+        -89.003088129542,
+        -3.0037514258249303,
+        131.97065920213103
+      ],
+      "normal": [
+        0.5857731533774508,
+        -0.0,
+        0.8104750537692308
+      ],
+      "wires": 1,
+      "bounds": [
+        [
+          -99.20664306255003,
+          -69.68597706433002
+        ],
+        [
+          -26.389596618879978,
+          12.649929929388009
+        ],
+        [
+          118.00916216383402,
+          139.34530761894703
+        ]
+      ]
+    },
+    {
+      "area": 1159.9742798151929,
+      "center": [
+        57.48816273744774,
+        13.148413136643171,
+        116.06153743268001
+      ],
+      "normal": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "wires": 1,
+      "bounds": [
+        [
+          -66.7571112974399,
+          164.22383136123017
+        ],
+        [
+          -27.235541629020986,
+          21.767534143726948
+        ],
+        [
+          116.06153553190003,
+          116.06153794197402
+        ]
+      ]
+    },
+    {
+      "area": 1157.5897308598114,
+      "center": [
+        57.21727888418127,
+        13.10190711964492,
+        117.06153743268001
+      ],
+      "normal": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "wires": 1,
+      "bounds": [
+        [
+          -66.7571112974399,
+          163.80799448949006
+        ],
+        [
+          -27.238060643978997,
+          21.71222488528997
+        ],
+        [
+          117.06153528470801,
+          117.06153968214502
+        ]
+      ]
+    }
+  ],
+  "profile_sha256": "2846192651f73b15bb2eb8a1138f8b2393add90eb65fb056d1117c74b238a8b2",
+  "preview_sha256": "3dd8bae99f330d89747306d27ebd5a55a71f7a955ff53de3189de39aeda05998",
+  "reference_sha256": "9e40f9d7a7d76bdfa60b36d3c8cde70897a0b60098b3a929ef30aa9fe588bb72",
+  "shell_sha256": "80d99f3295ed984e2262df5207f0bcbd64c6c5ebec98a706d8903c30aaa53ea0",
+  "completed_rib_datums": [
+    336.638786,
+    358.638786,
+    388.638786,
+    442.638786,
+    472.638786,
+    501.638786,
+    566.638786,
+    275.878517,
+    145.638786,
+    116.061537
+  ],
+  "scope": "Tenth independent transverse rib at Z116.061537; earlier ribs preserved, constant 1 mm thickness and 0.35 mm whole-outline allowance. Remaining candidate ribs and other local structures pending."
+}

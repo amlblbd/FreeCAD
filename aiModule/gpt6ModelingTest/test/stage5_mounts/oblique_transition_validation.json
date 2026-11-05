@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "transition": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "volume": 20.598343482797087
+  },
+  "oblique_overlap": 1.791144299835894,
+  "horizontal_overlap": 3.4240891076489763,
+  "connected_ribs": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "volume": 1642.7132911127585
+  },
+  "reload": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "volume": 1642.7132911127576
+  },
+  "file": "B_pillar_stage5_oblique_transition_local.FCStd",
+  "scope": "Local rib-to-rib connection; shell and whole assembly pending"
+}

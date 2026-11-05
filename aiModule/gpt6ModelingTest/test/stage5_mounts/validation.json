@@ -1,0 +1,134 @@
+{
+  "local": {
+    "passed": true,
+    "geometry": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 27,
+      "volume": 4131.73995851446,
+      "bop": "passed"
+    },
+    "wall_perturbation": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 27,
+      "volume": 4682.937060540237,
+      "bop": "passed"
+    },
+    "wall_volume_change": 551.197102025777,
+    "datum_shift": 10.0,
+    "reload": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 27,
+      "volume": 4131.739958514461,
+      "bop": "passed"
+    },
+    "file": "B_pillar_stage5_typical_mount.FCStd",
+    "sha256": "cbb3ef9a2490a244d612adb663006bbc0fbe5a33f37545461f8c6d8086085b17"
+  },
+  "interface": {
+    "rays": [
+      {
+        "x": 121,
+        "z": 412,
+        "y": [
+          15.699079401926092,
+          18.222479683216214
+        ]
+      },
+      {
+        "x": 121,
+        "z": 428,
+        "y": [
+          16.212146327179028,
+          18.730440160687117
+        ]
+      },
+      {
+        "x": 134.31256,
+        "z": 431,
+        "y": [
+          14.348260375424097,
+          16.908440715951336
+        ]
+      },
+      {
+        "x": 147,
+        "z": 412,
+        "y": [
+          11.244644333406605,
+          13.749036366018622
+        ]
+      },
+      {
+        "x": 147,
+        "z": 428,
+        "y": [
+          11.972412487242572,
+          14.49104133691587
+        ]
+      },
+      {
+        "x": 134.31256,
+        "z": 420,
+        "y": [
+          13.897101579126755,
+          16.459650787065456
+        ]
+      }
+    ],
+    "intersection_volume": 155.03725784163294,
+    "hole_center_clear": true,
+    "slot_mouth_clear": true,
+    "left_front_material": true,
+    "right_front_material": true
+  },
+  "assembly": {
+    "passed": true,
+    "geometry": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 877,
+      "bop": "passed"
+    },
+    "local_input_sha256": "cbb3ef9a2490a244d612adb663006bbc0fbe5a33f37545461f8c6d8086085b17",
+    "module_sha256": "35e7e22f04b3d271a89d0528eab0e2589d4af8b94adf67447b064c9cddc0b4c7",
+    "reload": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 877,
+      "bop": "passed"
+    },
+    "file": "B_pillar_stage5_first_mount.FCStd",
+    "sha256": "739b6d1e0f8fc44ffbf7123fb282982e1dac99f12f148dd15575398c97e9232d",
+    "stage4_sha256": "d61da73544f3a145889374201b56270f84b0c7a3c0350f371a389714551c216b"
+  },
+  "scope": "Stage 5 first typical mount integrated; remaining mounting seats and ribs pending.",
+  "sources": {
+    "archive_validation.py": "04f9d12946f74d92fa7f61d9eecbcde6538cc1aa833965a200605f591196816a",
+    "assemble_typical.py": "c47df638f4a0ccb24f204be508f9d3657ada55b61396c6d0adc8e25a8d82513d",
+    "build_typical.py": "4f2336e82eaf7506d89307cbd83646827a0c8a41a712b11a9b2c671dcd816a85",
+    "check_interface.py": "8fcbba3aa43f007e160324fe5090e7f81cedba658333e5c1d39264380e428604",
+    "extract_typical.py": "3dc7a3d0c67a5eebebc95f0feec33a5f4217778a76374bb7c5d010684276d1d6",
+    "inspect_reference.py": "f47b6ce1b97f51fd756612c84937ec3f9b024b9dabe401ca4d41f3f8b1729295",
+    "MountFeature.py": "35e7e22f04b3d271a89d0528eab0e2589d4af8b94adf67447b064c9cddc0b4c7",
+    "preview.py": "00cf2a26ad324aba84b31fb7a4b5ba6935c48cb8f1dcf0afa7d9da093570d334",
+    "run.py": "5d4337eaf2893ec10abaced4997303ee41ed2698f5dbb50811bee6c7406f4bab"
+  },
+  "inputs": {
+    "B_pillar_stage4_engineering.FCStd": "d61da73544f3a145889374201b56270f84b0c7a3c0350f371a389714551c216b",
+    "work/reference_for_sampling.brep": "9e40f9d7a7d76bdfa60b36d3c8cde70897a0b60098b3a929ef30aa9fe588bb72",
+    "work/integrated_candidate.brep": "80d99f3295ed984e2262df5207f0bcbd64c6c5ebec98a706d8903c30aaa53ea0"
+  },
+  "artifacts": {
+    "B_pillar_stage5_typical_mount.step": "e98bc25e10ce58534328df04570a5f08acde2e38847b0b10f74aa736bdfc571c",
+    "typical_mount_comparison.png": "911155b00c8ff05030cf2c55f364971dd326afdf3792d13da1aeda9af990e52a",
+    "OpenStage5.FCMacro": "010e2d745bb087a2c62b86634b60ef4c1dca9a87369e708646a24c6587c4f8c9"
+  }
+}

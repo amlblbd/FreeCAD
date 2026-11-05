@@ -1,0 +1,148 @@
+{
+  "holes": [
+    {
+      "name": "TypicalMount",
+      "reference_arcs": [
+        {
+          "center": [
+            134.31256000000008,
+            -12.716769,
+            419.5387860000001
+          ],
+          "radius": 4.7310194482079995,
+          "center_xz_error": 1.0247593068766006e-13,
+          "radius_error": 0.13101944820799982
+        },
+        {
+          "center": [
+            134.31256000000008,
+            -10.216769,
+            419.5387860000001
+          ],
+          "radius": 4.6,
+          "center_xz_error": 1.0247593068766006e-13,
+          "radius_error": 0.0
+        }
+      ]
+    },
+    {
+      "name": "MiddleMount",
+      "reference_arcs": [
+        {
+          "center": [
+            15.312560000000076,
+            -10.216769,
+            309.43878600000005
+          ],
+          "radius": 4.6,
+          "center_xz_error": 2.1488485235253042e-12,
+          "radius_error": 0.0
+        },
+        {
+          "center": [
+            15.312560000000076,
+            -12.716769,
+            309.43878600000005
+          ],
+          "radius": 4.7310194482079995,
+          "center_xz_error": 2.1488485235253042e-12,
+          "radius_error": 0.13101944820799982
+        }
+      ]
+    },
+    {
+      "name": "LowerMount",
+      "reference_arcs": [
+        {
+          "center": [
+            -99.68743999999992,
+            -10.216769,
+            56.538786000000016
+          ],
+          "radius": 4.6,
+          "center_xz_error": 8.101433657963767e-13,
+          "radius_error": 0.0
+        },
+        {
+          "center": [
+            -99.68743999999992,
+            -12.716769,
+            56.538786000000016
+          ],
+          "radius": 4.7310194482079995,
+          "center_xz_error": 8.101433657963767e-13,
+          "radius_error": 0.13101944820799982
+        }
+      ]
+    },
+    {
+      "name": "AsymmetricMount",
+      "reference_arcs": [
+        {
+          "center": [
+            134.31256000000008,
+            -13.716769,
+            59.838786
+          ],
+          "radius": 4.7310194482079995,
+          "center_xz_error": 8.526512829121202e-14,
+          "radius_error": 0.13101944820799982
+        },
+        {
+          "center": [
+            134.31256000000008,
+            -11.216769,
+            59.838786
+          ],
+          "radius": 4.6,
+          "center_xz_error": 8.526512829121202e-14,
+          "radius_error": 0.0
+        }
+      ]
+    },
+    {
+      "name": "UpperAsymmetricMount",
+      "reference_arcs": [
+        {
+          "center": [
+            61.312560000000076,
+            -8.716769,
+            534.138786
+          ],
+          "radius": 4.7310194482079995,
+          "center_xz_error": 1.3796244387938543e-13,
+          "radius_error": 0.13101944820799982
+        },
+        {
+          "center": [
+            61.312560000000076,
+            -6.216768999999999,
+            534.138786
+          ],
+          "radius": 4.6,
+          "center_xz_error": 1.3796244387938543e-13,
+          "radius_error": 0.0
+        }
+      ]
+    }
+  ],
+  "middle_probe_distance": 0.1135359536745318,
+  "middle_inward_trials": [
+    {
+      "dx": -0.1,
+      "inside": false
+    },
+    {
+      "dx": -0.25,
+      "inside": true
+    },
+    {
+      "dx": -0.5,
+      "inside": true
+    },
+    {
+      "dx": -1,
+      "inside": true
+    }
+  ]
+}

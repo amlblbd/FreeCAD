@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "features": [
+    {
+      "name": "LeftTopPlate1",
+      "contact": 6.328953188098859
+    },
+    {
+      "name": "LeftTopPlate2",
+      "contact": 6.654711860887819
+    },
+    {
+      "name": "LeftTopPlate3",
+      "contact": 6.339624038322904
+    },
+    {
+      "name": "RightTopPlate1",
+      "contact": 4.050244779150716
+    },
+    {
+      "name": "RightTopPlate2",
+      "contact": 4.587516471702514
+    },
+    {
+      "name": "RightTopPlate3",
+      "contact": 4.050744455438878
+    }
+  ],
+  "file": "B_pillar_stage5_top_details_connected.FCStd"
+}

@@ -1,0 +1,185 @@
+{
+  "file": "B_pillar_stage4_transition.FCStd",
+  "sha256": "f5a345a11bbc8baf626c9d0f7febfe363d78a49d75659438f728f10a69e2cbe7",
+  "geometry": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 851,
+    "volume": 481593.13792430965,
+    "area": 401189.2280649318,
+    "bbox": [
+      -223.50589749118282,
+      -31.93398851627967,
+      0.0,
+      229.09570061,
+      32.978771210767135,
+      614.9115208938176
+    ],
+    "orientation": "Forward",
+    "bop": "passed"
+  },
+  "stage3_proxy": "SectionSurface",
+  "states": {
+    "TransitionRepairedBody": [
+      "Up-to-date"
+    ],
+    "UpperMasterLoft": [
+      "Up-to-date"
+    ],
+    "LowerCrownLoft": [
+      "Up-to-date"
+    ]
+  },
+  "components": [
+    {
+      "name": "TransitionWall134",
+      "geometry": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 12,
+        "volume": 513.7303326240205,
+        "area": 717.8954940947248,
+        "bbox": [
+          206.35620893284587,
+          -31.857750919602218,
+          44.90278599999999,
+          221.47818148169654,
+          2.1499326110348544,
+          47.40278599999999
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      }
+    },
+    {
+      "name": "TransitionWall138",
+      "geometry": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 13,
+        "volume": 620.593108516045,
+        "area": 826.5789840380944,
+        "bbox": [
+          -221.5031439157258,
+          -31.85751740610101,
+          42.366785978658015,
+          -204.72395086831625,
+          3.550744946080041,
+          44.86678600000002
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      }
+    },
+    {
+      "name": "TransitionWall159",
+      "geometry": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 12,
+        "volume": 890.9780329995847,
+        "area": 1052.1473455053413,
+        "bbox": [
+          219.0687922039291,
+          -14.947608891833966,
+          5.063960100087966,
+          223.5043622116073,
+          25.008636383319757,
+          45.411289906712
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      }
+    },
+    {
+      "name": "TransitionWall249",
+      "geometry": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 12,
+        "volume": 836.8324624083208,
+        "area": 998.4259032298671,
+        "bbox": [
+          -223.5043630040359,
+          -12.804017741980514,
+          5.117251774710464,
+          -219.65473933511268,
+          25.948434282103452,
+          42.866794706813806
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      }
+    },
+    {
+      "name": "TransitionWall166",
+      "geometry": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 11,
+        "volume": 1107.6530291066233,
+        "area": 1158.8816393972597,
+        "bbox": [
+          202.90733048622204,
+          -31.98897011291523,
+          43.39427348975627,
+          207.8414529126651,
+          14.943162256184978,
+          61.65927567359614
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      }
+    },
+    {
+      "name": "TransitionWall247",
+      "geometry": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 11,
+        "volume": 1146.0152888626283,
+        "area": 1228.2457985998249,
+        "bbox": [
+          -205.66190868713514,
+          -31.945412271621617,
+          35.79053584090348,
+          -201.32495363062597,
+          20.688862852903725,
+          56.55333657749583
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      }
+    },
+    {
+      "name": "RightWebFiller",
+      "geometry": {
+        "valid": true,
+        "closed": true,
+        "solids": 1,
+        "faces": 7,
+        "volume": 145.28134776354804,
+        "area": 208.87752357954827,
+        "bbox": [
+          202.03359350231995,
+          -3.3391393882369584,
+          42.41970605175001,
+          229.09570061,
+          16.19325162570908,
+          47.402789161000015
+        ],
+        "orientation": "Forward",
+        "bop": "passed"
+      }
+    }
+  ],
+  "file_unchanged": true,
+  "passed": true
+}

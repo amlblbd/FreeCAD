@@ -1,0 +1,20 @@
+import sys,json,hashlib
+from pathlib import Path
+import FreeCAD as App
+import FreeCADGui as Gui
+folder=Path(__file__).resolve().parent
+sys.path.insert(0,str(folder));import MountFeature,MountUnion,AsymmetricMount,ClipPost,LowerPad,RightLowerReturn,UpperMount,UpperPost,UpperPad,UpperReturn,TransverseRib,SecondRib
+proof=json.loads((folder/'validation_second_rib.json').read_text(encoding='utf-8'))
+assert proof['passed'],'No passed second rib checkpoint'
+path=folder/proof['file']
+if hashlib.sha256(path.read_bytes()).hexdigest()!=proof['sha256']:
+    App.Console.PrintWarning('Document has been edited; checkpoint results apply to its original values.\n')
+doc=next((d for d in App.listDocuments().values() if d.FileName and Path(d.FileName).resolve()==path.resolve()),None)
+if doc is None:doc=App.openDocument(str(path))
+App.setActiveDocument(doc.Name)
+for obj in doc.Objects:
+    if obj.ViewObject:obj.ViewObject.Visibility=False
+doc.ShellWithTwoRibs.ViewObject.Visibility=True
+doc.ShellWithTwoRibs.ViewObject.ShapeColor=(.68,.79,.88)
+Gui.activeDocument().activeView().viewRear();Gui.activeDocument().activeView().fitAll()
+App.Console.PrintMessage('Stage 5: two transverse ribs at Z336.64 and Z358.64. Edit SecondTransverseRib thickness and profile; other ribs pending.\n')

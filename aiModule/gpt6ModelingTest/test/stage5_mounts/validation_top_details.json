@@ -1,0 +1,258 @@
+{
+  "passed": true,
+  "input_sha256": "60ac34f41e3d68e2e84c2e0f985e4f48ac7fa619be15a2638df02d4272abd0c7",
+  "assembly": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 2445,
+    "bop": "passed"
+  },
+  "reload": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 2445,
+    "bop": "passed"
+  },
+  "keyholes": {
+    "TypicalMount": true,
+    "MiddleMount": true,
+    "LowerMount": true,
+    "AsymmetricMount": true,
+    "UpperAsymmetricMount": true
+  },
+  "post_roots": {
+    "ForwardPost": true,
+    "UpperForwardPost": true
+  },
+  "repaired_probes": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "file": "B_pillar_stage5_top_details.FCStd",
+  "sha256": "8c58a2ead51226b0dda1ff81ff3ce229eacc9b20b441fdc9704d527c8837280a",
+  "source_hashes": {
+    "MountFeature.py": "35e7e22f04b3d271a89d0528eab0e2589d4af8b94adf67447b064c9cddc0b4c7",
+    "MountUnion.py": "171b7954b49d11992826dd64deee003522a25654ccba46c04f2e520a08ad6bab",
+    "AsymmetricMount.py": "d3fa652f9811d1f770beb25af0e6f2bac121409c6232f0cdee5e14dcb0685dc6",
+    "ClipPost.py": "f42faf85c0fdeae5f3e012997a90043445c101ceeccccd1970c7774e32af5ca7",
+    "LowerPad.py": "7bf14ba7030b17a706e3575419f89ce8557947290290d6c0e6daaeb70dc09e7d",
+    "RightLowerReturn.py": "d767362f3de5ae6ee0a763e9d419baca1e89b116084cad29db95c5457c3a8530",
+    "UpperMount.py": "378cfba4e4ca3629f8ba1b21bb4f3591ea7e982a453cc93f40c8b23c94d5a7d1",
+    "UpperPost.py": "3f9f486c5d2b9c9d6a4d8a9f1782be13b6745fbdc3cbdad9edd58a778cf830ad",
+    "UpperPad.py": "4a3c53d1d19dcf260fd59970d976e2c473be2640a5cccd66e16940fbd299924d",
+    "UpperReturn.py": "3829c354523cf310a100e778ff16a5b4e9450d5e1e0f631a18504ee82eddb32e",
+    "TransverseRib.py": "a61c7f5de9bbd64b86489737a25c6ae009174db5ad9f6127e0018ff0d89c24b4",
+    "SecondRib.py": "edb609a6420d5a2ec181ac43ff4bcbe2b128fc122de2b034061743f19c9a76cd",
+    "ThirdRib.py": "abf3b110a09627c0463794d13c2c11f41a70b32ecba9b4108ef3daaeb2cfefdc",
+    "FourthRib.py": "4f70e646a62c63f36cda89294fd8de487c0492c742093c2f35df58f19c827c71",
+    "FifthRib.py": "e7f26c3b8c0bc36ad3b4099bacf2cdda6953e40101be2174c50c60a218a10c16",
+    "SixthRib.py": "4a4ee55715fb13e216acd69b21b51f879918f29ce805f9c15ac71cdf738fbee7",
+    "SeventhRib.py": "a03c8b9360cfe490f42db6de471264f22ac2dca779ac529689ab4e8d27ed3da6",
+    "EighthRib.py": "1533a51355eaa99535a5d62ea1303dbffde75a1f46e42c4615e7ac258646505a",
+    "NinthRib.py": "8853c32342a547b55b46f30a4b5744d82eb901ac3f41d95dbbc55f56b967faef",
+    "TenthRib.py": "0ca69a0ac02f2dec20e3f42f7717d6c889fb25aba57a9bc0d2f054b481e897d9",
+    "inspect_tenth_rib.py": "75fb45c18719fcc2139215c686f19d1bae8d156c17286dd888f176f1f021d08e",
+    "prepare_tenth_rib.py": "985a2f7dc93ff74672220d942da1e467840379f889d74d6129cf2ed082fbef7c",
+    "build_tenth_rib_local.py": "7906b6c1965b1d1cac6b04c23d5216d3120508f67ecec4c614a621c076910e48",
+    "check_tenth_rib_connection.py": "00cbe7514eb7da031108d16e63629a64cae5f3a8b32a4cd0e3bf65dd8857e0f4",
+    "assemble_tenth_rib.py": "9724980360ab219a4573cf1f738880cfb14f598e80e35ca72be6290e4f103f86",
+    "preview_tenth_rib.py": "cc4038ced33f62bd27de8ce3e8edad65672cded80110c562aeb614e0c9ca781d",
+    "archive_tenth_rib.py": "cfca5d6edebcaf0725632143f72c2b002f3b4ed7f02c71e3dabba0cb5de8fa6c",
+    "OpenTenRibs.FCMacro": "c1b2bde2605ce47de06637e58ab3a014920908ceb258d12130946f67e2ce80b5",
+    "ObliqueRib.py": "8d61c66899558337f1fdc28e6c98a723a1d1ea71f900854aa4d8c2a48ed37271",
+    "ObliqueTransition.py": "d1cb9bedf4bd6484f746b70d7864d68ac61cbf6cc467ceb06aa92e0e698fef42",
+    "assemble_oblique_rib.py": "f24b6d10050fcd4da97e4b154377aed63b6ca109da50157a91fc9b1388b7dfc4",
+    "OpenObliqueRib.FCMacro": "1cbff2fcd04832cd9488bd20b26432eeb38b27a3639e8a6e51f502860e3b7042",
+    "archive_oblique_rib.py": "1a686ba2e47504fa16819696a396ce41e5081bf8d05bfba6c5b8550c8ebb7ce6",
+    "VerticalRib.py": "064a5aa2319d59b4a8282a84db620199d7589c7af1535926ce2c80293fcf5934",
+    "check_vertical_connection.py": "4d7b87f85b0d6b77d4cb8e25453b371940ff5c61f7b36755460e3fe932320747",
+    "assemble_vertical_rib.py": "abb0c116debf6c1a5d3bf3cb90ad9584fc404d41c86c0f9de5d1182ff96b586d",
+    "OpenVerticalRib.FCMacro": "1766eeb93cbaf438bafc39202c0426d7487c88e88ca3be3c72015852eb6275c8",
+    "archive_vertical_rib.py": "e55a69eae5bb32d0fde5b56950aa073390d752845ee3d541656a0bf36e5c1357",
+    "TopRib.py": "32ee6afa6a5c800b313c5341debf5c732cd67a1793069a00ebd905489e551663",
+    "prepare_top_rib.py": "005053d0dda1beeef4118d925bac3d2ce97ece19f730e8fdaa7ff257513e3828",
+    "build_top_rib_local.py": "c5d5ae6a4f8a79c2c0ec8b8ff87baafffa87cdc5565d1c6a6a9bbd63546c4cad",
+    "check_top_rib_connection.py": "075d27185883d665e38f43628a93947f8a41ff9c2fc33234b5d082b26546be6f",
+    "preview_top_rib.py": "77573421a1913729843da49677e3e34d48bc72b7cf3155911de145351b6da8a7",
+    "inspect_top_candidate.py": "fbb4d5596494567ad5f0555972916ef23b874dba93d5e463cc95b5653a6732dd",
+    "assemble_top_rib.py": "dea4f156240cd03f325a411b6533ebc8aaa875c45447450a7c6dac0da14505ba",
+    "OpenTopRib.FCMacro": "114b8ece79620fd9ea116eb7289dd460abcf9f359e70bfc118f18560fe506ff4",
+    "archive_top_rib.py": "f4078f24555a8199b8a2b453a936763ecd5421749c19ab2bd5ce0092e1954a45",
+    "TopDetailsUnion.py": "18a70feb7fd81f705888238a36dc7e75f58d1336d1114f2548e6a202896326fe",
+    "build_top_details_local.py": "554a6a1a0f84a0e05324833b14219c7665c586cf34b9af3af5089a9a6907a584",
+    "check_top_details_connection.py": "0f4c46282aaa9f7de3dff7d219a87859de1c7498eb1269d98c29c74ee3d5604d",
+    "audit_top_details.py": "689cde88cfff0d761a04c6a92d28851ade66ab7a2c4fbe21d1dcc4ddd0fe169f",
+    "assemble_top_details.py": "2ea7d358d56ca26fcb8a7b73f7baaaa091eed380f3ff372f7ed03e476b11831c",
+    "OpenTopDetails.FCMacro": "e34c625fbc7fb10af5d4e272dfcb15e52a1caf9cd60dda65413cae3ed5d91f54",
+    "archive_top_details.py": "af15c8718f361090bce377cbc4931278e53ef14c7c8eb3edd8984c6ecc2e75e7"
+  },
+  "local_validation": {
+    "passed": true,
+    "features": [
+      {
+        "name": "LeftTopPlate1",
+        "contact": 6.328953188098859
+      },
+      {
+        "name": "LeftTopPlate2",
+        "contact": 6.654711860887819
+      },
+      {
+        "name": "LeftTopPlate3",
+        "contact": 6.339624038322904
+      },
+      {
+        "name": "RightTopPlate1",
+        "contact": 4.050244779150716
+      },
+      {
+        "name": "RightTopPlate2",
+        "contact": 4.587516471702514
+      },
+      {
+        "name": "RightTopPlate3",
+        "contact": 4.050744455438878
+      }
+    ],
+    "file": "B_pillar_stage5_top_details_connected.FCStd"
+  },
+  "audit": {
+    "scope": "Interior point audit of paired small horizontal top-side features",
+    "features": [
+      {
+        "side": "left",
+        "z": 588.438786,
+        "reference_samples": 3,
+        "covered": 0,
+        "missing": [
+          [
+            19.0,
+            -18.0,
+            588.938786
+          ],
+          [
+            19.0,
+            -12.0,
+            588.938786
+          ],
+          [
+            23.0,
+            -12.0,
+            588.938786
+          ]
+        ]
+      },
+      {
+        "side": "left",
+        "z": 591.638786,
+        "reference_samples": 1,
+        "covered": 0,
+        "missing": [
+          [
+            19.0,
+            -12.0,
+            592.138786
+          ]
+        ]
+      },
+      {
+        "side": "left",
+        "z": 593.438786,
+        "reference_samples": 3,
+        "covered": 0,
+        "missing": [
+          [
+            19.0,
+            -18.0,
+            593.938786
+          ],
+          [
+            19.0,
+            -12.0,
+            593.938786
+          ],
+          [
+            23.0,
+            -12.0,
+            593.938786
+          ]
+        ]
+      },
+      {
+        "side": "right",
+        "z": 588.138786,
+        "reference_samples": 3,
+        "covered": 0,
+        "missing": [
+          [
+            195.0,
+            -12.0,
+            588.638786
+          ],
+          [
+            199.0,
+            -18.0,
+            588.638786
+          ],
+          [
+            199.0,
+            -12.0,
+            588.638786
+          ]
+        ]
+      },
+      {
+        "side": "right",
+        "z": 591.638786,
+        "reference_samples": 1,
+        "covered": 0,
+        "missing": [
+          [
+            199.0,
+            -12.0,
+            592.138786
+          ]
+        ]
+      },
+      {
+        "side": "right",
+        "z": 593.138786,
+        "reference_samples": 3,
+        "covered": 0,
+        "missing": [
+          [
+            195.0,
+            -12.0,
+            593.638786
+          ],
+          [
+            199.0,
+            -18.0,
+            593.638786
+          ],
+          [
+            199.0,
+            -12.0,
+            593.638786
+          ]
+        ]
+      }
+    ]
+  },
+  "local_sha256": "18932e3965399eb276bed71652d06920ee45b1daaafbb62e083968150f187a65",
+  "scope": "Six top-side plates integrated; 14 previously missing probes covered; final completeness review pending."
+}

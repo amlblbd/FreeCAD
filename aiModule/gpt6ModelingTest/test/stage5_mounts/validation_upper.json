@@ -1,0 +1,279 @@
+{
+  "passed": true,
+  "input_sha256": "1493fbaae8da898cd6be1c6fae9140ff7a75099b45bd742e5267439411d35292",
+  "local_sha256": "8bb695f5e8450afde9d165d9bc1eebfcae9011ea7d22c7253dcedb44c6479d85",
+  "assembly": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 1176,
+    "bop": "passed"
+  },
+  "reload": {
+    "valid": true,
+    "closed": true,
+    "solids": 1,
+    "faces": 1176,
+    "bop": "passed"
+  },
+  "keyholes": {
+    "TypicalMount": true,
+    "MiddleMount": true,
+    "LowerMount": true,
+    "AsymmetricMount": true,
+    "UpperAsymmetricMount": true
+  },
+  "file": "B_pillar_stage5_five_mounts.FCStd",
+  "sha256": "5f716627ad714126be265fd504074959debbcebe640b4fdb4b5bdf6e06aed2f3",
+  "source_hashes": {
+    "MountFeature.py": "35e7e22f04b3d271a89d0528eab0e2589d4af8b94adf67447b064c9cddc0b4c7",
+    "MountUnion.py": "171b7954b49d11992826dd64deee003522a25654ccba46c04f2e520a08ad6bab",
+    "AsymmetricMount.py": "d3fa652f9811d1f770beb25af0e6f2bac121409c6232f0cdee5e14dcb0685dc6",
+    "ClipPost.py": "f42faf85c0fdeae5f3e012997a90043445c101ceeccccd1970c7774e32af5ca7",
+    "LowerPad.py": "7bf14ba7030b17a706e3575419f89ce8557947290290d6c0e6daaeb70dc09e7d",
+    "RightLowerReturn.py": "d767362f3de5ae6ee0a763e9d419baca1e89b116084cad29db95c5457c3a8530",
+    "UpperMount.py": "378cfba4e4ca3629f8ba1b21bb4f3591ea7e982a453cc93f40c8b23c94d5a7d1",
+    "build_upper_local.py": "6d8f090498d1bfb2c961a5214d97c17bd97fbe1154612cb437345788f6c747e6",
+    "inspect_upper_root.py": "2ccc7646aab3a2933a6e0e9a37908c8a1abe48b9113df9e1f8ab85f11ef2cf8a",
+    "assemble_upper.py": "8f337464c6155a905eba97d83cb7ed2ea0521fa4aaf02b7326903a240e772eea",
+    "preview_upper.py": "f6fcdee5e3c69048de60c637e9b1fd12d191b8ce05894f5a6c169d4a9b0e3e97",
+    "archive_upper.py": "f09d3a14762f1a3d00a5222871a4b62ec9fa882eb5684e7c244b0cbd9337eb85",
+    "OpenFiveMounts.FCMacro": "ccbdc3c5bb391b2cf096ff67b95a719f0c289cc3233845f68af8a3bd3c8290c4"
+  },
+  "local_validation": {
+    "passed": true,
+    "local": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 48,
+      "volume": 7447.949056450433,
+      "bop": "passed"
+    },
+    "material": {
+      "keyhole": {
+        "expected": false,
+        "actual": false
+      },
+      "mouth": {
+        "expected": false,
+        "actual": false
+      },
+      "post_interface": {
+        "expected": false,
+        "actual": false
+      },
+      "auxiliary": {
+        "expected": false,
+        "actual": false
+      },
+      "left_material": {
+        "expected": true,
+        "actual": true
+      },
+      "right_material": {
+        "expected": true,
+        "actual": true
+      }
+    },
+    "contact_volume": 415.2786867577536,
+    "root_vertices_inside_shell": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "wall_trial": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 48,
+      "volume": 8347.133656342468,
+      "bop": "passed"
+    },
+    "volume_change": 899.1845998920353,
+    "reference_family_max_vertex_distance": 1.0056627395985135e-11,
+    "reload": {
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "faces": 48,
+      "volume": 7447.949056450435,
+      "bop": "passed"
+    },
+    "file": "B_pillar_stage5_upper_local.FCStd",
+    "sha256": "8bb695f5e8450afde9d165d9bc1eebfcae9011ea7d22c7253dcedb44c6479d85"
+  },
+  "shell_sha256": "80d99f3295ed984e2262df5207f0bcbd64c6c5ebec98a706d8903c30aaa53ea0",
+  "reference_sha256": "9e40f9d7a7d76bdfa60b36d3c8cde70897a0b60098b3a929ef30aa9fe588bb72",
+  "root_samples": [
+    {
+      "x": 38,
+      "z": 525,
+      "y": [
+        16.924693372949417,
+        19.457406093953228
+      ]
+    },
+    {
+      "x": 38,
+      "z": 540,
+      "y": [
+        17.71233573821808,
+        20.23983132564079
+      ]
+    },
+    {
+      "x": 38,
+      "z": 555,
+      "y": [
+        18.4711619557807,
+        20.993826409189623
+      ]
+    },
+    {
+      "x": 38,
+      "z": 560,
+      "y": [
+        18.74385803307828,
+        21.265622587802575
+      ]
+    },
+    {
+      "x": 48,
+      "z": 525,
+      "y": [
+        18.41788575810339,
+        20.943841827397257
+      ]
+    },
+    {
+      "x": 48,
+      "z": 540,
+      "y": [
+        19.170851501071898,
+        21.696958668366715
+      ]
+    },
+    {
+      "x": 48,
+      "z": 555,
+      "y": [
+        19.962073598164814,
+        22.48777429653589
+      ]
+    },
+    {
+      "x": 48,
+      "z": 560,
+      "y": [
+        20.254413420156183,
+        22.779932601879743
+      ]
+    },
+    {
+      "x": 61,
+      "z": 525,
+      "y": [
+        19.936237522064374,
+        22.455841937873302
+      ]
+    },
+    {
+      "x": 61,
+      "z": 540,
+      "y": [
+        20.7000071162716,
+        23.223643629559064
+      ]
+    },
+    {
+      "x": 61,
+      "z": 555,
+      "y": [
+        21.569805514156677,
+        24.09722877469693
+      ]
+    },
+    {
+      "x": 61,
+      "z": 560,
+      "y": [
+        21.897130877183763,
+        24.4252903046335
+      ]
+    },
+    {
+      "x": 73,
+      "z": 525,
+      "y": [
+        20.934857030534747,
+        23.44729669192205
+      ]
+    },
+    {
+      "x": 73,
+      "z": 540,
+      "y": [
+        21.753992906201297,
+        24.270472788535116
+      ]
+    },
+    {
+      "x": 73,
+      "z": 555,
+      "y": [
+        22.721104534617076,
+        25.24420750030979
+      ]
+    },
+    {
+      "x": 73,
+      "z": 560,
+      "y": [
+        23.086272686643525,
+        25.61120410980203
+      ]
+    },
+    {
+      "x": 82,
+      "z": 525,
+      "y": [
+        21.43993535904707,
+        23.945923846495646
+      ]
+    },
+    {
+      "x": 82,
+      "z": 540,
+      "y": [
+        22.322003078204922,
+        24.83051178491688
+      ]
+    },
+    {
+      "x": 82,
+      "z": 555,
+      "y": [
+        23.37123402201084,
+        25.88772353275428
+      ]
+    },
+    {
+      "x": 82,
+      "z": 560,
+      "y": [
+        23.766122991092196,
+        26.285394774148436
+      ]
+    }
+  ],
+  "preview_sha256": "1a81e4700764ae7318c20619857b16dd01a259823d07123cfbc5ecf7f612e0e1",
+  "scope": "Five mounting seat bodies; upper asymmetric post and lower details pending. Planar upper root embedded in shell; front edge rounds simplified."
+}

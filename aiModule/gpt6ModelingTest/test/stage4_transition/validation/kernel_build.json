@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "source_sha256": "81173e1e16fd04ebf117cbed783852fe494f7fbfa2e07213c2c83369dba478c9",
+  "binary_sha256": "d46c6cce58ce755f280520feee2b52deb2800820c55bca91c96fcd4938db837e",
+  "executable": "kernel_heal_81173e1e16fd.exe",
+  "compiler": "D:\\vs2022_community\\IDE\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+  "library": "E:\\FreeCAD\\.pixi\\envs\\default\\Library",
+  "reused_binary": true
+}
