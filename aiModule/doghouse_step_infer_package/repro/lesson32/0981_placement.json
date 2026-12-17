@@ -1,0 +1,75 @@
+{
+  "schema": "doghouse_clip_placement.v1",
+  "selected_clip": "5406019",
+  "clip_step": "E:\\FreeCAD\\aiModule\\doghouse_step_infer_package\\卡扣库\\5406019.stp",
+  "clip_radius_mm": 2.25,
+  "clip_depth_mm": 3.0,
+  "diameter_gap_mm": 1.5,
+  "placement_count": 2,
+  "placements": [
+    {
+      "hole_index": 1,
+      "instance_id": 3,
+      "matrix": [
+        [
+          0.998664169,
+          0.026710885,
+          0.044230977,
+          2916.697020835
+        ],
+        [
+          0.026710886,
+          0.465891578,
+          -0.884438545,
+          -605.497398999
+        ],
+        [
+          -0.044230976,
+          0.884438545,
+          0.464555761,
+          1008.70161643
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "flipped": false,
+      "invert_direction": false
+    },
+    {
+      "hole_index": 2,
+      "instance_id": 4,
+      "matrix": [
+        [
+          0.99882673,
+          0.026551243,
+          0.040498983,
+          2754.269848689
+        ],
+        [
+          0.026551244,
+          0.399135085,
+          -0.916507604,
+          -588.498567567
+        ],
+        [
+          -0.040498982,
+          0.916507604,
+          0.397961828,
+          1069.591884872
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "flipped": false,
+      "invert_direction": false
+    }
+  ]
+}

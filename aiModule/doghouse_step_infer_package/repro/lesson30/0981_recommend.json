@@ -1,0 +1,136 @@
+{
+  "schema": "doghouse_clip_recommendation.v1",
+  "source_step": "step - 副本2\\未命名-0981535409815353.step",
+  "mode": "all_holes_same_clip",
+  "hole_count": 2,
+  "representative_hole_count": 1,
+  "representative_hole_radius_mm": 3.0,
+  "representative_hole_diameter_mm": 6.0,
+  "representative_hole_depth_mm": 11.565834,
+  "hole_radius_mm": 3.0,
+  "hole_diameter_mm": 6.0,
+  "hole_depth_mm": 11.565834,
+  "holes": [
+    {
+      "index": 1,
+      "instance_id": 3,
+      "center": [
+        2916.15447,
+        -605.888558,
+        1008.589044
+      ],
+      "radius_mm": 3.0,
+      "depth_mm": 11.565834,
+      "mount_face_idx": 771,
+      "hole_face_indices": [
+        944,
+        945
+      ]
+    },
+    {
+      "index": 2,
+      "instance_id": 4,
+      "center": [
+        2753.914001,
+        -589.35601,
+        1069.662009
+      ],
+      "radius_mm": 4.5,
+      "depth_mm": 0.0,
+      "mount_face_idx": 916,
+      "hole_face_indices": [
+        1026,
+        1028,
+        1032,
+        1033
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "rank": 1,
+      "name": "5406019",
+      "clip_radius_mm": 2.25,
+      "clip_diameter_mm": 4.5,
+      "clip_depth_mm": 3.0,
+      "clip_step": "E:\\FreeCAD\\aiModule\\doghouse_step_infer_package\\卡扣库\\5406019.stp",
+      "diameter_gap_mm": 1.5,
+      "depth_gap_mm": 8.565834,
+      "diameter_valid": true,
+      "score": 1.606583
+    },
+    {
+      "rank": 2,
+      "name": "Q69502",
+      "clip_radius_mm": 4.85,
+      "clip_diameter_mm": 9.7,
+      "clip_depth_mm": 18.7417,
+      "clip_step": "E:\\FreeCAD\\aiModule\\doghouse_step_infer_package\\卡扣库\\Q69502.step",
+      "diameter_gap_mm": -3.7,
+      "depth_gap_mm": 7.175866,
+      "diameter_valid": false,
+      "score": 210.667587
+    },
+    {
+      "rank": 3,
+      "name": "CLIP_D_B_R1.02",
+      "clip_radius_mm": 2.779688,
+      "clip_diameter_mm": 5.559375,
+      "clip_depth_mm": 2.7,
+      "clip_step": "E:\\FreeCAD\\aiModule\\doghouse_step_infer_package\\卡扣库\\CLIP_D_B_R1.02.step",
+      "diameter_gap_mm": 0.440625,
+      "depth_gap_mm": 8.865834,
+      "diameter_valid": false,
+      "score": 23.88346
+    },
+    {
+      "rank": 4,
+      "name": "IX-05402112",
+      "clip_radius_mm": 2.5,
+      "clip_diameter_mm": 5.0,
+      "clip_depth_mm": 2.5,
+      "clip_step": "E:\\FreeCAD\\aiModule\\doghouse_step_infer_package\\卡扣库\\IX-05402112.step",
+      "diameter_gap_mm": 1.0,
+      "depth_gap_mm": 9.065834,
+      "diameter_valid": false,
+      "score": 12.156583
+    },
+    {
+      "rank": 5,
+      "name": "09855056",
+      "clip_radius_mm": 2.75,
+      "clip_diameter_mm": 5.5,
+      "clip_depth_mm": 2.3,
+      "clip_step": "E:\\FreeCAD\\aiModule\\doghouse_step_infer_package\\卡扣库\\09855056.step",
+      "diameter_gap_mm": 0.5,
+      "depth_gap_mm": 9.265834,
+      "diameter_valid": false,
+      "score": 22.676583
+    },
+    {
+      "rank": 6,
+      "name": "Q693022",
+      "clip_radius_mm": 3.0,
+      "clip_diameter_mm": 6.0,
+      "clip_depth_mm": 2.0,
+      "clip_step": "E:\\FreeCAD\\aiModule\\doghouse_step_infer_package\\卡扣库\\Q693022.step",
+      "diameter_gap_mm": 0.0,
+      "depth_gap_mm": 9.565834,
+      "diameter_valid": false,
+      "score": 133.206583
+    },
+    {
+      "rank": 7,
+      "name": "CLIP_D_B_R1.03",
+      "clip_radius_mm": 9.200362,
+      "clip_diameter_mm": 18.400723,
+      "clip_depth_mm": 1.2,
+      "clip_step": "E:\\FreeCAD\\aiModule\\doghouse_step_infer_package\\卡扣库\\CLIP_D_B_R1.03.step",
+      "diameter_gap_mm": -12.400723,
+      "depth_gap_mm": 10.365834,
+      "diameter_valid": false,
+      "score": 393.70177
+    }
+  ],
+  "selected_clip": "5406019"
+}

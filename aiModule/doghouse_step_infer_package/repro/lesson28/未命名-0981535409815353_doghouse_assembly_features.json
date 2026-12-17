@@ -1,0 +1,927 @@
+{
+  "schema": "doghouse_assembly_features.v1",
+  "source_step": "step - 副本2\\未命名-0981535409815353.step",
+  "source_prediction_schema": "doghouse_face_predictions.v1",
+  "method": {
+    "doghouse_scope": "ai_prediction",
+    "mount_face": "vf2_then_ai_structure",
+    "hole": "vf2_analytic_or_ai_structure",
+    "vf2_required": false,
+    "prefer_ai_structure_fallback": true,
+    "vf2_mount_priority": true,
+    "experimental_freeform_endpoint": true
+  },
+  "instances": [
+    {
+      "instance_id": 1,
+      "status": "ok",
+      "scope_faces": [
+        555,
+        660,
+        712,
+        713,
+        715,
+        781,
+        782,
+        783,
+        784,
+        834,
+        835,
+        838,
+        896,
+        897,
+        898,
+        899,
+        900,
+        901,
+        902,
+        903,
+        904,
+        905,
+        906,
+        910,
+        911,
+        912,
+        913,
+        914,
+        947,
+        948,
+        949,
+        950,
+        951,
+        952,
+        953,
+        962,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1057,
+        1058,
+        1059,
+        1062,
+        1063,
+        1079,
+        1080,
+        1081,
+        1082,
+        1083,
+        1084,
+        1093,
+        1094,
+        1095,
+        1096,
+        1101,
+        1102
+      ],
+      "mount_face": {
+        "face_idx": 897,
+        "score": 28.406604,
+        "area": 314.08164,
+        "center": [
+          2530.898709,
+          -628.97763,
+          1043.892195
+        ],
+        "normal": [
+          0.047297,
+          -0.928068,
+          0.369396
+        ],
+        "mount_prob": 0.997928,
+        "outer_support_margin": 1.645833,
+        "role_hint": "mount",
+        "source": "ai_structure",
+        "near_hole_faces": [
+          1003,
+          1004,
+          1005,
+          1006,
+          1007
+        ],
+        "near_hole_group_count": 1
+      },
+      "mount_candidates": [
+        {
+          "face_idx": 897,
+          "score": 28.406604,
+          "area": 314.08164,
+          "center": [
+            2530.898709,
+            -628.97763,
+            1043.892195
+          ],
+          "normal": [
+            0.047297,
+            -0.928068,
+            0.369396
+          ],
+          "mount_prob": 0.997928,
+          "outer_support_margin": 1.645833,
+          "role_hint": "mount",
+          "source": "ai_structure"
+        },
+        {
+          "face_idx": 899,
+          "score": 26.382322,
+          "area": 390.53931,
+          "center": [
+            2530.989856,
+            -627.005347,
+            1042.067869
+          ],
+          "normal": [
+            -0.047297,
+            0.928068,
+            -0.369396
+          ],
+          "mount_prob": 0.996228,
+          "outer_support_margin": 4.145833,
+          "role_hint": "mount",
+          "source": "ai_structure"
+        },
+        {
+          "face_idx": 903,
+          "score": 8.021849,
+          "area": 594.010315,
+          "center": [
+            2526.836907,
+            -621.000455,
+            1031.100946
+          ],
+          "normal": [
+            0.051266,
+            -0.921467,
+            0.385058
+          ],
+          "mount_prob": 0.203089,
+          "outer_support_margin": 10.874193,
+          "role_hint": "doghouse",
+          "source": "ai_structure"
+        }
+      ],
+      "hole_groups": [
+        {
+          "face_indices": [
+            1003,
+            1004,
+            1005,
+            1006,
+            1007
+          ],
+          "radius": null,
+          "center": [
+            2532.117818,
+            -630.416558,
+            1036.737092
+          ],
+          "axis": null,
+          "u_sum": null,
+          "source": "ai_structure",
+          "mean_hole_wall_prob": 0.996603,
+          "mount_face_idx": 897
+        }
+      ],
+      "hole_method": "ai_structure",
+      "vf2_reliable_analytic": false
+    },
+    {
+      "instance_id": 2,
+      "status": "ok",
+      "scope_faces": [
+        680,
+        681,
+        682,
+        683,
+        684,
+        694,
+        695,
+        696,
+        854,
+        855,
+        856,
+        857,
+        858,
+        859,
+        860,
+        861,
+        862,
+        863,
+        864,
+        865,
+        866,
+        871,
+        872,
+        873,
+        874,
+        875,
+        876,
+        877,
+        878,
+        964,
+        965,
+        966,
+        967,
+        968,
+        969,
+        970,
+        971,
+        972,
+        973,
+        974,
+        975,
+        976,
+        977,
+        978,
+        979,
+        980,
+        981,
+        982,
+        983,
+        984,
+        985,
+        986,
+        987,
+        988,
+        994,
+        995,
+        996,
+        997,
+        1064,
+        1065,
+        1066,
+        1067,
+        1068,
+        1069,
+        1070,
+        1071,
+        1072,
+        1073,
+        1078,
+        1097,
+        1098
+      ],
+      "mount_face": {
+        "face_idx": 861,
+        "score": 27.57222,
+        "area": 186.878265,
+        "center": [
+          2709.142255,
+          -696.69187,
+          811.549345
+        ],
+        "normal": [
+          0.054489,
+          -0.921749,
+          0.38394
+        ],
+        "mount_prob": 0.998632,
+        "outer_support_margin": 1.646275,
+        "role_hint": "mount",
+        "source": "ai_structure",
+        "near_hole_faces": [
+          976,
+          977,
+          978
+        ],
+        "near_hole_group_count": 1
+      },
+      "mount_candidates": [
+        {
+          "face_idx": 861,
+          "score": 27.57222,
+          "area": 186.878265,
+          "center": [
+            2709.142255,
+            -696.69187,
+            811.549345
+          ],
+          "normal": [
+            0.054489,
+            -0.921749,
+            0.38394
+          ],
+          "mount_prob": 0.998632,
+          "outer_support_margin": 1.646275,
+          "role_hint": "mount",
+          "source": "ai_structure"
+        },
+        {
+          "face_idx": 972,
+          "score": 25.247826,
+          "area": 219.501171,
+          "center": [
+            2708.742333,
+            -694.010396,
+            811.532251
+          ],
+          "normal": [
+            -0.054489,
+            0.921749,
+            -0.38394
+          ],
+          "mount_prob": 0.996538,
+          "outer_support_margin": 4.146275,
+          "role_hint": "mount",
+          "source": "ai_structure"
+        }
+      ],
+      "hole_groups": [
+        {
+          "face_indices": [
+            976,
+            977,
+            978
+          ],
+          "radius": null,
+          "center": [
+            2711.984167,
+            -696.916566,
+            807.350913
+          ],
+          "axis": null,
+          "u_sum": null,
+          "source": "ai_structure",
+          "mean_hole_wall_prob": 0.998465,
+          "mount_face_idx": 861
+        }
+      ],
+      "hole_method": "ai_structure",
+      "vf2_reliable_analytic": false
+    },
+    {
+      "instance_id": 3,
+      "status": "ok",
+      "scope_faces": [
+        171,
+        172,
+        344,
+        345,
+        346,
+        530,
+        531,
+        532,
+        533,
+        534,
+        535,
+        536,
+        537,
+        538,
+        539,
+        540,
+        541,
+        542,
+        543,
+        544,
+        545,
+        548,
+        755,
+        758,
+        759,
+        760,
+        761,
+        762,
+        763,
+        764,
+        765,
+        766,
+        767,
+        768,
+        769,
+        770,
+        771,
+        772,
+        773,
+        774,
+        775,
+        776,
+        777,
+        778,
+        779,
+        780,
+        931,
+        932,
+        933,
+        934,
+        935,
+        936,
+        937,
+        938,
+        939,
+        940,
+        941,
+        942,
+        943,
+        944,
+        945,
+        946,
+        1051,
+        1052,
+        1053,
+        1054,
+        1055,
+        1056
+      ],
+      "mount_face": {
+        "face_idx": 771,
+        "score": 73.006302,
+        "area": 240.44218,
+        "center": [
+          2915.041037,
+          -605.253882,
+          1013.462696
+        ],
+        "normal": [
+          0.044231,
+          -0.884439,
+          0.464556
+        ],
+        "near_hole_faces": [
+          944,
+          945
+        ],
+        "near_hole_group_count": 1,
+        "rims_hole": true,
+        "coaxial_through_hole": true,
+        "has_analytic_hole": true,
+        "axis_direction_score": 0.0,
+        "axis_abs_score": 0.935903,
+        "parallel_plane_link": true,
+        "parallel_plane_count": 2,
+        "outer_endpoint_bonus": 7.414068,
+        "bottom_alignment_score": 0.932002,
+        "bottom_alignment_bonus": 5.592014,
+        "hole_bbox_centrality": 0.438429,
+        "hole_center_bonus": 6.576429,
+        "local_reference_face_idx": 779,
+        "local_reference_parallel_score": 0.999417,
+        "local_reference_distance": 13.119109,
+        "local_reference_bonus": 13.620106,
+        "outer_support_margin": 1.292966,
+        "role_hint": "mount"
+      },
+      "mount_candidates": [
+        {
+          "face_idx": 771,
+          "score": 73.006302,
+          "area": 240.44218,
+          "center": [
+            2915.041037,
+            -605.253882,
+            1013.462696
+          ],
+          "normal": [
+            0.044231,
+            -0.884439,
+            0.464556
+          ],
+          "near_hole_faces": [
+            944,
+            945
+          ],
+          "near_hole_group_count": 1,
+          "rims_hole": true,
+          "coaxial_through_hole": true,
+          "has_analytic_hole": true,
+          "axis_direction_score": 0.0,
+          "axis_abs_score": 0.935903,
+          "parallel_plane_link": true,
+          "parallel_plane_count": 2,
+          "outer_endpoint_bonus": 7.414068,
+          "bottom_alignment_score": 0.932002,
+          "bottom_alignment_bonus": 5.592014,
+          "hole_bbox_centrality": 0.438429,
+          "hole_center_bonus": 6.576429,
+          "local_reference_face_idx": 779,
+          "local_reference_parallel_score": 0.999417,
+          "local_reference_distance": 13.119109,
+          "local_reference_bonus": 13.620106,
+          "outer_support_margin": 1.292966,
+          "role_hint": "mount"
+        },
+        {
+          "face_idx": 764,
+          "score": 56.984522,
+          "area": 295.559328,
+          "center": [
+            2915.807261,
+            -603.233709,
+            1011.854338
+          ],
+          "normal": [
+            -0.044231,
+            0.884439,
+            -0.464556
+          ],
+          "near_hole_faces": [
+            944,
+            945
+          ],
+          "near_hole_group_count": 1,
+          "rims_hole": true,
+          "coaxial_through_hole": true,
+          "has_analytic_hole": true,
+          "axis_direction_score": 0.935903,
+          "axis_abs_score": 0.935903,
+          "parallel_plane_link": true,
+          "parallel_plane_count": 1,
+          "outer_endpoint_bonus": 2.414068,
+          "bottom_alignment_score": -0.932002,
+          "bottom_alignment_bonus": -5.592014,
+          "hole_bbox_centrality": 0.564777,
+          "hole_center_bonus": 8.47166,
+          "local_reference_face_idx": 779,
+          "local_reference_parallel_score": 0.999417,
+          "local_reference_distance": 10.619109,
+          "local_reference_bonus": 8.620106,
+          "outer_support_margin": 3.792966,
+          "role_hint": "mount"
+        }
+      ],
+      "hole_groups": [
+        {
+          "radius": 3.0,
+          "face_indices": [
+            944,
+            945
+          ],
+          "u_sum": 8.190369690411185,
+          "v_max": 11.565834305166934,
+          "best_idx": 944,
+          "center": [
+            2916.15447,
+            -605.888558,
+            1008.589044
+          ],
+          "axis": [
+            -0.355237,
+            0.741341,
+            -0.569403
+          ],
+          "face_idx": 944,
+          "source": "vf2",
+          "mount_face_idx": 771
+        }
+      ],
+      "hole_method": "vf2_topo",
+      "vf2_reliable_analytic": true
+    },
+    {
+      "instance_id": 4,
+      "status": "ok",
+      "scope_faces": [
+        576,
+        705,
+        716,
+        717,
+        718,
+        719,
+        720,
+        725,
+        726,
+        826,
+        827,
+        894,
+        915,
+        916,
+        917,
+        918,
+        919,
+        920,
+        921,
+        922,
+        925,
+        930,
+        954,
+        955,
+        959,
+        960,
+        961,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039,
+        1040,
+        1041,
+        1042,
+        1043,
+        1044,
+        1045,
+        1046,
+        1047,
+        1048,
+        1049,
+        1050,
+        1060,
+        1061,
+        1085,
+        1086,
+        1087,
+        1088,
+        1089,
+        1090,
+        1091,
+        1092,
+        1103,
+        1104
+      ],
+      "mount_face": {
+        "face_idx": 916,
+        "score": 28.15451,
+        "area": 261.796383,
+        "center": [
+          2747.373295,
+          -591.775151,
+          1067.580279
+        ],
+        "normal": [
+          0.040499,
+          -0.916508,
+          0.397962
+        ],
+        "mount_prob": 0.997401,
+        "outer_support_margin": 1.538819,
+        "role_hint": "mount",
+        "source": "ai_structure",
+        "near_hole_faces": [
+          1026,
+          1028,
+          1032,
+          1033
+        ],
+        "near_hole_group_count": 1
+      },
+      "mount_candidates": [
+        {
+          "face_idx": 916,
+          "score": 28.15451,
+          "area": 261.796383,
+          "center": [
+            2747.373295,
+            -591.775151,
+            1067.580279
+          ],
+          "normal": [
+            0.040499,
+            -0.916508,
+            0.397962
+          ],
+          "mount_prob": 0.997401,
+          "outer_support_margin": 1.538819,
+          "role_hint": "mount",
+          "source": "ai_structure"
+        },
+        {
+          "face_idx": 915,
+          "score": 23.699271,
+          "area": 409.26142,
+          "center": [
+            2748.354283,
+            -589.459365,
+            1066.531702
+          ],
+          "normal": [
+            -0.040499,
+            0.916508,
+            -0.397962
+          ],
+          "mount_prob": 0.850484,
+          "outer_support_margin": 4.038819,
+          "role_hint": "mount",
+          "source": "ai_structure"
+        },
+        {
+          "face_idx": 1027,
+          "score": 7.56147,
+          "area": 56.48287,
+          "center": [
+            2749.837273,
+            -590.121668,
+            1066.509031
+          ],
+          "normal": [
+            0.22901,
+            -0.923573,
+            0.307519
+          ],
+          "mount_prob": 0.19933,
+          "outer_support_margin": 4.801682,
+          "role_hint": "doghouse",
+          "source": "ai_structure"
+        }
+      ],
+      "hole_groups": [
+        {
+          "face_indices": [
+            1026,
+            1028,
+            1032,
+            1033
+          ],
+          "radius": 4.5,
+          "center": [
+            2753.914001,
+            -589.35601,
+            1069.662009
+          ],
+          "axis": null,
+          "u_sum": null,
+          "source": "ai_structure",
+          "mean_hole_wall_prob": 0.998252,
+          "mount_face_idx": 916
+        }
+      ],
+      "hole_method": "ai_structure",
+      "vf2_reliable_analytic": false
+    },
+    {
+      "instance_id": 5,
+      "status": "ok",
+      "scope_faces": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        95,
+        199,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        228,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        577,
+        578,
+        579,
+        580,
+        581,
+        582,
+        583,
+        828,
+        829,
+        830
+      ],
+      "mount_face": {
+        "face_idx": 221,
+        "score": 27.857628,
+        "area": 131.836121,
+        "center": [
+          2753.328319,
+          -671.846208,
+          952.831815
+        ],
+        "normal": [
+          0.029894,
+          -0.920361,
+          0.389925
+        ],
+        "mount_prob": 0.998558,
+        "outer_support_margin": 0.99244,
+        "role_hint": "mount",
+        "source": "ai_structure",
+        "near_hole_faces": [
+          217,
+          218,
+          219
+        ],
+        "near_hole_group_count": 1
+      },
+      "mount_candidates": [
+        {
+          "face_idx": 221,
+          "score": 27.857628,
+          "area": 131.836121,
+          "center": [
+            2753.328319,
+            -671.846208,
+            952.831815
+          ],
+          "normal": [
+            0.029894,
+            -0.920361,
+            0.389925
+          ],
+          "mount_prob": 0.998558,
+          "outer_support_margin": 0.99244,
+          "role_hint": "mount",
+          "source": "ai_structure"
+        },
+        {
+          "face_idx": 86,
+          "score": 25.672209,
+          "area": 200.185363,
+          "center": [
+            2754.028192,
+            -669.390463,
+            952.1631
+          ],
+          "normal": [
+            -0.029894,
+            0.920361,
+            -0.389925
+          ],
+          "mount_prob": 0.991504,
+          "outer_support_margin": 3.49244,
+          "role_hint": "mount",
+          "source": "ai_structure"
+        }
+      ],
+      "hole_groups": [
+        {
+          "face_indices": [
+            217,
+            218,
+            219
+          ],
+          "radius": null,
+          "center": [
+            2756.61717,
+            -668.434015,
+            957.427917
+          ],
+          "axis": null,
+          "u_sum": null,
+          "source": "ai_structure",
+          "mean_hole_wall_prob": 0.996995,
+          "mount_face_idx": 221
+        }
+      ],
+      "hole_method": "ai_structure",
+      "vf2_reliable_analytic": false
+    }
+  ]
+}
