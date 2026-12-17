@@ -38,4 +38,27 @@
 | `.pt` | 训练后保存的模型参数 |
 | `_doghouse_pred_faces.json` | 对一件零件的识别结果 |
 
-下次从 [学习大纲与进度](doghouse_learning_outline.md) 的实操阶段继续。
+## 第 19–21 课 · 0981 实操
+
+### 用现成权重推理
+
+0981 的 STEP 和人工标注在 `step - 副本2`。本次用发布权重和已有 Point-MAE 特征缓存在 CPU 上推理，读取 1105 个面，预测 5 根柱、346 个安装柱面。实测约 30 秒，包含 Python 启动、几何读取、推理和写文件。本次复用了 AutoMate 环境的 NumPy 和 PyTorch，并使用 Doghouse 环境中已安装的 PythonOCC。独立 Pixi 环境的安装已停止。
+
+预测 JSON 中，`face_predictions` 记录单个面的分数与分组，`doghouse_instances` 下的 `faces` 列表记录整根柱包含的面编号。人工第 1 根和预测第 5 根有 65 个面重合，并集是 66，IoU 为 65 ÷ 66。预测漏了面 203。这个面的 `doghouse_ratio` 是 0.335543，低于面阈值 0.5，所以被判为背景，`doghouse` 为 0，`instance_id` 为 -1。
+
+假设模型补回 203，却多圈一个背景面，交集就是 66，并集是 67，IoU 为 66 ÷ 67。两次 IoU 四舍五入到三位小数都是 0.985，查看面编号可以区分漏圈和多圈。
+
+### 准备并查看训练数据
+
+用 0981 的 STEP 和人工标注生成了 `0981_graph.npz`。面 203 的 `face_doghouse` 是 1，表示属于安装柱。`face_instance` 也是 1，表示属于第 1 根柱。训练标签取自人工标注。与面 203 相邻的面有 78、202、204，对应的同实例边标签分别是 0、0、1。因此面 204 也属于第 1 根柱。
+
+`face_features` 的尺寸是 1105 行、12 列。一行对应一个面，一列对应一种几何特征。换成 2000 个面、每面仍有 12 个特征时，尺寸就是 2000 × 12。训练程序用面特征和相邻关系作输入，用人工标注生成的面标签和边标签衡量预测误差。
+
+### 本次实操文件
+
+- [几何 JSON](../../repro/lesson19/未命名-0981535409815353_doghouse_infer.json)
+- [推理输入 NPZ](../../repro/lesson19/未命名-0981535409815353_doghouse_points.npz)
+- [预测 JSON](../../repro/lesson19/未命名-0981535409815353_doghouse_pred_faces.json)
+- [标注已合并的训练 NPZ](../../repro/lesson19/0981_graph.npz)
+
+下次从 [学习大纲与进度](doghouse_learning_outline.md) 的第 22 课继续。
