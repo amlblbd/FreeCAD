@@ -16,7 +16,19 @@
 - [x] 第 27–29 课。查看安装面与孔壁，比较加入结构权重前后的结果，区分孔壁识别和孔规格补全。
 - [x] 第 30–32 课。核对两个孔使用同款卡扣时的直径差，生成并阅读位姿 JSON。
 
-课程例子和真实标注数据见 [学习笔记](doghouse_learning_notes.md)。
+## 课本索引
+
+| 想复习的内容 | 从哪里开始 |
+|---|---|
+| 安装柱是什么，自动装配经过哪些步骤 | [第一章　认识安装柱和自动装配任务](doghouse_learning_notes.md#chapter-1) |
+| STEP、JSON、NPY、NPZ、PT 分别存什么，适合用什么打开 | [第一章　先认文件，再选打开方式](doghouse_learning_notes.md#chapter-1) |
+| CAD 面、共边关系、人工标注和面图 | [第二章　把 STEP 变成模型能读的面图](doghouse_learning_notes.md#chapter-2) |
+| 损失、参数、阈值和实例分组 | [第三章　模型怎样学习，怎样给新零件打分](doghouse_learning_notes.md#chapter-3) |
+| 查漏检面、逐根配对和手算 IoU | [第四章　第一次读懂真实预测 JSON](doghouse_learning_notes.md#chapter-4) |
+| 5 轮和 20 轮对照、留出评估 | [第五章　从准备数据到训练和验证](doghouse_learning_notes.md#chapter-5) |
+| 找安装面、看着色 STEP、核对孔壁 | [第六章　在安装柱上找到安装面和孔壁](doghouse_learning_notes.md#chapter-6) |
+| 直径差、深度差、共用卡扣的逐孔检查 | [第七章　按孔的尺寸推荐卡扣](doghouse_learning_notes.md#chapter-7) |
+| 旋转和平移、按输出定位问题 | [第八章　读取装配位姿与定位问题](doghouse_learning_notes.md#chapter-8) |
 
 ## 下次从这里开始
 
